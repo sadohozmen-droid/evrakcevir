@@ -3,7 +3,7 @@ title: UDF Dosyası Nasıl Açılır? Programsız 3 Yol (Telefon Dahil)
 h1: UDF dosyası nasıl açılır?
 description: UYAP'tan inen UDF dosyasını UYAP Doküman Editörü ile, programsız PDF'e çevirerek ya da Word'e aktararak açmanın yolları. Telefonda açma ve sık hatalar.
 date: 2026-11-16
-updated: 2026-11-27
+updated: 2026-11-30
 tools: udf-pdf, udf-word, word-udf
 ---
 UDF dosyasını açmanın en hızlı yolu, dosyayı tarayıcıda PDF'e çevirmektir. Bilgisayarınıza program kurmanız gerekmez, telefonda da çalışır. Aşağıda üç yolu da anlatıyoruz.
@@ -39,7 +39,7 @@ Evet. [Word → UDF aracı](/word-udf-cevirme/) .docx dosyanızı UDF biçimine 
 ## Sık sorulan sorular
 
 ### UDF dosyası neden açılmıyor?
-Bilgisayarınızda UDF biçimini tanıyan bir program olmadığı için açılmaz. Dosyayı PDF'e çevirerek ya da UYAP Doküman Editörü'nü kurarak açabilirsiniz.
+Bilgisayarınızda UDF biçimini tanıyan bir program olmadığı için açılmaz. Dosyayı PDF'e çevirerek ya da UYAP Doküman Editörü'nü kurarak açabilirsiniz. Dosya .zip olarak inmişse ya da yanlış programda açılıyorsa çözümler [UDF dosyası açılmıyor](/rehber/udf-dosyasi-acilmiyor/) rehberinde.
 
 ### UDF'yi PDF'e çevirmek güvenli mi?
 Evrakçevir'de dönüşüm tarayıcınızda yapılır ve dosya hiçbir sunucuya gönderilmez. Bu yüzden gizli dava evrakı için de kullanılabilir.

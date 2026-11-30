@@ -18,7 +18,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | pdf küçültme, pdf 2 mb altına düşürme | /pdf-kucultme/ | yayında |
 | pdf sayfa silme, pdf'den sayfa silme, pdf sayfa ayırma | /pdf-sayfa-ayirma/ | yayında |
 | dilekçe nasıl yazılır, dilekçe örneği | /dilekce-yazma/ | yayında |
-| istifa dilekçesi örneği | /istifa-dilekcesi/ | yayında |
+| istifa dilekçesi örneği, istifa dilekçesi nasıl yazılır, istifa ihbar süresi | /istifa-dilekcesi/ | yayında |
 | bilgi edinme dilekçesi | /bilgi-edinme-dilekcesi/ | yayında |
 | eyp word'e çevirme, eyp to word | /eyp-dosyasi-acma/ (SSS) | yayında |
 | eyp dosyası nedir, kep ile gelen dosya açılmıyor | /rehber/eyp-dosyasi-nedir/ | yayında |
@@ -36,6 +36,6 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | uyap doküman editörü nedir, nasıl kurulur, javaw hatası | /rehber/uyap-dokuman-editoru-nedir/ | yayında |
 | şikâyet dilekçesi örneği | dilekçe sayfası | planlı |
 | eyp pdf'e çevirme, eyp to pdf | /eyp-dosyasi-acma/ (SSS) | yayında |
-| udf dosyası açılmıyor, udf .zip olarak iniyor (indirme/uzantı sorunları) | rehber (önce /rehber/uyap-dokuman-editoru-nedir/ ile çakışma kontrolü) | planlı |
+| udf dosyası açılmıyor, udf .zip olarak iniyor (indirme/uzantı sorunları) | /rehber/udf-dosyasi-acilmiyor/ (editör hataları ayrıntısı /rehber/uyap-dokuman-editoru-nedir/'de) | yayında |
 | eyp imzası nasıl doğrulanır, eyp imza geçerli mi | rehber (araç doğrulamaz; İmzager yolu anlatılır) | planlı |
 | e-arşiv fatura görüntüleme programı | /rehber/e-fatura-xml-dosyasi-nasil-acilir/ (SSS) | planlı |

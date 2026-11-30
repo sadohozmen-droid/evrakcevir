@@ -3,7 +3,7 @@ title: UDF Dosyası Telefonda Nasıl Açılır? Android ve iPhone
 h1: UDF dosyası telefonda nasıl açılır?
 description: UYAP'tan ya da WhatsApp'tan gelen UDF dosyasını Android ve iPhone'da uygulama kurmadan açın: dosyayı tarayıcıda PDF'e çevirin. Adım adım anlatım ve çözümler.
 date: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-30
 tools: udf-pdf, udf-word
 ---
 UDF dosyasını telefonda açmanın en kısa yolu, dosyayı telefonun tarayıcısında PDF'e çevirmektir. Android ve iPhone'da UDF'yi doğrudan açan yerleşik bir uygulama yoktur, ama oluşan PDF her telefonda açılır. Uygulama kurmanız ya da bilgisayara geçmeniz gerekmez.
@@ -52,7 +52,7 @@ Evet. Metni kopyalamak ya da düzenlemek istiyorsanız [UDF → Word aracını](
 ## Telefonda sık karşılaşılan sorunlar
 
 - **Dosya seçicide UDF dosyasını göremiyorum.** Dosya büyük olasılıkla WhatsApp ya da e-posta uygulamasının içinde kalmıştır. iPhone'da paylaş menüsünden "Dosyalara Kaydet"i seçin. Android'de dosya seçicinin Son kullanılanlar bölümüne bakın; orada da yoksa dosyayı paylaş menüsüyle Google Drive'a gönderin ve seçicide Drive'dan seçin.
-- **Dosya adı .udf ile bitmiyor.** Bazı uygulamalar dosya adını değiştirebilir. Araç yalnızca .udf uzantılı dosyaları kabul eder; dosyayı UYAP'tan ya da göndericiden yeniden indirin.
+- **Dosya adı .udf ile bitmiyor.** Bazı uygulamalar dosya adını değiştirebilir ya da sonuna .zip ekleyebilir. Araç yalnızca .udf uzantılı dosyaları kabul eder; adı düzeltin ya da dosyayı yeniden indirin. Ayrıntılar [UDF dosyası açılmıyor](/rehber/udf-dosyasi-acilmiyor/) rehberinde.
 - **"Geçerli bir UDF dosyası değil" uyarısı.** İndirme yarım kalmış ya da dosya .udf adıyla kaydedilmiş başka bir dosya olabilir. Dosyayı yeniden indirip deneyin.
 - **PDF'i bulamıyorum.** Android'de Dosyalar uygulamasında İndirilenler klasörüne, iPhone'da Dosyalar uygulamasında İndirilenler klasörüne bakın.
 
