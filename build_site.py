@@ -486,6 +486,10 @@ paper = f'<div class="paper" aria-hidden="true"><div class="ph">T.C.<br>… MAHK
 probs = "".join(f'<div class="prob"><p class="q">{e(q)}</p><div class="a"><p>{e(a)}</p><div class="links">' + "".join(f'<a href="/{TOOL_BY_ID[i]["slug"]}/">{e(TOOL_BY_ID[i]["card"])}</a>' for i in ids) + '</div></div></div>' for q, a, ids in HOME_PROBLEMS)
 groups = "".join(f'<section class="home-group"><h3 style="font-size:18px">{e(g)}</h3><nav class="grid" aria-label="{e(g)}">' + "".join(card(TOOL_BY_ID[i]) for i in ids) + '</nav></section>' for g, ids in GROUPS)
 hfaq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in HOME_FAQ)
+home_guides = (f'<section class="sec" aria-labelledby="rehberler-h"><h2 id="rehberler-h">Rehberler</h2>'
+               f'<p class="intro">Dosyanın ne olduğunu ve neden açılmadığını adım adım anlatan yazılar.</p><nav class="grid" aria-label="Rehberler">'
+               + "".join(f'<a class="card" href="/rehber/{g["slug"]}/"><h3>{e(g.get("h1", g.get("title", "")))}</h3></a>' for g in GUIDES)
+               + '</nav><p style="margin-top:16px"><a class="btn ghost" href="/rehber/">Tüm rehberler</a></p></section>') if GUIDES else ""
 home_ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": SITE + "/", "inLanguage": "tr", "description": HOME["desc"]},
            {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": t["card"], "url": SITE + f"/{t['slug']}/"} for i, t in enumerate(TOOLS)]},
            faq_ld(HOME_FAQ)]
@@ -535,6 +539,7 @@ home_body = f"""<main class="wrap">
     </div>
   </section>
 
+  {home_guides}
   <section class="sec" aria-labelledby="sss">
     <h2 id="sss">Sık sorulan sorular</h2>
     <div class="qa">{hfaq}</div>

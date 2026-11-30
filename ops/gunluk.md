@@ -26,3 +26,4 @@
 - 2026-11-28: Günlük rapor (Search Console 27 Kasım: 0 tıklama, 26 gösterim, sıra 9,6). /kimlik-on-arka-tek-sayfa/ SSS'sine 'Kimlik fotoğrafını PDF'e nasıl çeviririm?' eklendi (PDF birleştirme aracına bağlantı).
 - 2026-11-28: Haftalık rakip analizi (ops/raporlar/rakip-2026-11-28.md): /eyp-dosyasi-acma/ 'eyp dosyası açma' sonuçlarında ilk sayfada. EYP araç SSS'sine 'EYP dosyası PDF'e nasıl çevrilir?' eklendi; tabloya 3 planlı niyet, seo-plan.md'ye 3 araç fikri.
 - 2026-11-29: Günlük rapor (Search Console 28 Kasım: 1 tıklama, 23 gösterim, sıra 12,9; /imz-dosyasi-acma/ '.imz' sorgusundan tıklama). Site değişikliği yok.
+- 2026-11-30: Günlük rapor + haftalık özet (23-29 Kasım: 3 tıklama, 156 gösterim; önceki hafta 2/56). Ana sayfaya 'Rehberler' bölümü: 7 rehberin tamamına doğrudan bağlantı (önceden yalnızca /rehber/ dizinine bağlanıyordu).
