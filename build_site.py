@@ -419,6 +419,32 @@ def write(path, content):
     full = os.path.join(OUT, path.strip("/"), "index.html") if path != "/" else os.path.join(OUT, "index.html")
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w", encoding="utf-8").write(content)
+    PAGE_HASH[path] = _page_hash(content)
+
+# ---------- sayfa bazında lastmod ----------
+# Her sayfanın içerik özeti lastmod.json'da tutulur; sitemap'te yalnızca içeriği gerçekten
+# değişen sayfanın tarihi güncellenir. (Varlık sürümü ?v=... özete katılmaz.)
+import hashlib
+PAGE_HASH = {}
+LASTMOD_FILE = "lastmod.json"
+def _page_hash(content):
+    return hashlib.sha1(re.sub(r"\?v=[0-9a-f]+", "", content).encode("utf-8")).hexdigest()[:16]
+try:
+    _LASTMOD = json.load(open(LASTMOD_FILE, encoding="utf-8"))
+except Exception:
+    _LASTMOD = {}
+def lastmod(path):
+    """Sayfa içeriği kayıtlı özetle aynıysa kayıtlı tarih, değiştiyse bugün."""
+    h = PAGE_HASH.get(path)
+    rec = _LASTMOD.get(path)
+    if h is None:
+        return SRC_DATE
+    if not rec or rec.get("h") != h:
+        _LASTMOD[path] = {"h": h, "d": TODAY}
+    return _LASTMOD[path]["d"]
+def save_lastmod():
+    json.dump(dict(sorted(_LASTMOD.items())), open(LASTMOD_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(LASTMOD_FILE, "a").write("\n")
 
 # ---------- rehberler (rehber/*.md) ----------
 import glob as _glob
@@ -581,9 +607,10 @@ about_body = f"""<main class="wrap"><article class="legal" style="max-width:780p
 write("/hakkimizda/", head(about_title, about_desc, "/hakkimizda/", [], "", "hakkimizda") + about_body + foot(False))
 
 # ---------- gizlilik ----------
-priv = f"""<main class="wrap"><article class="legal">
+PRIV_DATE = "2026-11-16"  # gizlilik metni değişirse bu tarihi güncelleyin
+priv =f"""<main class="wrap"><article class="legal">
 <h1>Gizlilik ve KVKK</h1>
-<p>Son güncelleme: {TODAY}</p>
+<p>Son güncelleme: {PRIV_DATE}</p>
 <h2>Dosyalarınız</h2>
 <p>{BRAND} araçlarına eklediğiniz dosyalar (UDF, Word, PDF, XML, fotoğraf) yalnızca kendi cihazınızdaki tarayıcıda işlenir. Bu dosyalar sunucularımıza gönderilmez, kaydedilmez ve üçüncü kişilerle paylaşılmaz. Ana sayfada seçtiğiniz dosya, ilgili araç sayfasına aktarılmak üzere yalnızca tarayıcınızın kendi deposunda birkaç saniyeliğine tutulur ve araç sayfası açılınca silinir.</p>
 <h2>Kişisel veriler</h2>
@@ -600,7 +627,7 @@ nf = nf.replace('<link rel="canonical" href="' + SITE + '/404.html">', '<meta na
 open(os.path.join(OUT, "404.html"), "w", encoding="utf-8").write(nf)
 urls = ["/"] + [f"/{t['slug']}/" for t in TOOLS] + ["/hakkimizda/", "/gizlilik/"]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-    f"  <url><loc>{SITE}{u}</loc><lastmod>{SRC_DATE}</lastmod></url>\n" for u in urls) + "</urlset>\n"
+    f"  <url><loc>{SITE}{u}</loc><lastmod>{lastmod(u)}</lastmod></url>\n" for u in urls) + "</urlset>\n"
 open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 open(os.path.join(OUT, "CNAME"), "w").write(SITE.replace("https://", "") + "\n")
@@ -649,7 +676,7 @@ if GUIDES:
     items = "".join(f'<a class="card" href="/rehber/{g["slug"]}/"><h3>{e(g.get("h1", g.get("title", "")))}</h3><p>{e(g.get("description", ""))}</p></a>' for g in GUIDES)
     write("/rehber/", head(f"Rehberler – UDF, EYP, e-İmza ve e-Fatura | {BRAND}", f"UYAP UDF, KEP EYP, e-imzalı İMZ ve e-Fatura XML dosyalarıyla ilgili adım adım rehberler. Dosya nasıl açılır, nasıl çevrilir, nelere dikkat edilir; hepsi burada.", "/rehber/", [])
           + f'<main class="wrap"><section class="legal" style="max-width:none"><h1>Rehberler</h1><p class="note">Resmî dosya biçimleriyle ilgili adım adım anlatımlar.</p><nav class="grid">{items}</nav></section></main>' + foot(False))
-    sm = open(os.path.join(OUT, "sitemap.xml")).read().replace("</urlset>\n", "".join(f"  <url><loc>{SITE}/rehber/{g['slug']}/</loc><lastmod>{g.get('updated', g.get('date', TODAY))}</lastmod></url>\n" for g in GUIDES) + f"  <url><loc>{SITE}/rehber/</loc><lastmod>{max([SRC_DATE] + [str(g.get('updated', g.get('date', SRC_DATE))) for g in GUIDES])}</lastmod></url>\n</urlset>\n")
+    sm = open(os.path.join(OUT, "sitemap.xml")).read().replace("</urlset>\n", "".join(f"  <url><loc>{SITE}/rehber/{g['slug']}/</loc><lastmod>{g.get('updated', g.get('date', TODAY))}</lastmod></url>\n" for g in GUIDES) + f"  <url><loc>{SITE}/rehber/</loc><lastmod>{lastmod('/rehber/')}</lastmod></url>\n</urlset>\n")
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
 print("rehber:", len(GUIDES))
 
@@ -657,3 +684,5 @@ print("rehber:", len(GUIDES))
 if os.path.isdir("static"):
     for _n in os.listdir("static"):
         shutil.copy(os.path.join("static", _n), os.path.join(OUT, _n))
+
+save_lastmod()
