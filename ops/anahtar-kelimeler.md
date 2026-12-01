@@ -39,3 +39,4 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | udf dosyası açılmıyor, udf .zip olarak iniyor (indirme/uzantı sorunları) | /rehber/udf-dosyasi-acilmiyor/ (editör hataları ayrıntısı /rehber/uyap-dokuman-editoru-nedir/'de) | yayında |
 | eyp imzası nasıl doğrulanır, eyp imza geçerli mi | rehber (araç doğrulamaz; İmzager yolu anlatılır) | planlı |
 | e-arşiv fatura görüntüleme programı | /rehber/e-fatura-xml-dosyasi-nasil-acilir/ (SSS) | planlı |
+| tc kimlik kartı boyutu, kimlik boyutu kaç cm | /kimlik-on-arka-tek-sayfa/ (SSS) | yayında |
