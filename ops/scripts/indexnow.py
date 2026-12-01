@@ -22,7 +22,7 @@ req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
                              headers={"Content-Type": "application/json; charset=utf-8"}, method="POST")
 try:
     with urllib.request.urlopen(req, timeout=30) as r:
-        print("IndexNow:", r.status, len(urls), "URL", *urls, sep="\n  ")
+        print(f"IndexNow: HTTP {r.status}, {len(urls)} URL bildirildi"); print(*urls, sep="\n")
 except urllib.error.HTTPError as e:
     print("IndexNow hata:", e.code, e.read()[:300])
     sys.exit(1)
