@@ -7,7 +7,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | udf pdf çevirme, udf to pdf | /udf-pdf-cevirme/ | yayında |
 | udf dosyası nasıl açılır, udf açma | /rehber/udf-dosyasi-nasil-acilir/ | yayında |
 | udf word çevirme | /udf-word-cevirme/ | yayında |
-| word udf çevirme, word'ü udf yapma | /word-udf-cevirme/ | yayında |
+| word udf çevirme, word'ü udf yapma, word to udf, word udf dönüştürücü | /word-udf-cevirme/ | yayında |
 | pdf udf çevirme | /pdf-udf-cevirme/ | yayında |
 | eyp dosyası açma, eyp nasıl açılır | /eyp-dosyasi-acma/ | yayında |
 | imz dosyası açma, imz uzantılı dosya | /imz-dosyasi-acma/ | yayında |

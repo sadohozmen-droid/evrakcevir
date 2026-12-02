@@ -18,7 +18,7 @@ TOOL_TEXT = {
    gets=["Word, LibreOffice ve Google Dokümanlar'da açılan bir .docx dosyası", "Düzenlemeye hazır metin ve tablolar"],
    faq_override={"UDF'yi Word'e çevirince biçim bozulur mu?": "Hayır, biçim büyük ölçüde korunur. Paragraf hizası, girintiler, satır aralığı, yazı tipi ve boyutu ile tablolar aktarılır. UDF içindeki görseller Word çıktısına eklenmez. Görselli belgeler için UDF'yi PDF'e çevirin."}),
  "word-udf": dict(
-   title="Word UDF Çevirme – Word Dilekçeyi UYAP UDF'ye Dönüştürün",
+   title="Word UDF Çevirme – Word Dosyasını UDF'ye Dönüştürücü",
    desc="Word'de yazdığınız dilekçeyi UYAP'a uygun UDF formatına çevirin. Hizalama, numaralı maddeler, kalın ve altı çizili yazı ile tablolar aktarılır. Ücretsiz.",
    who="Dilekçesini Word'de yazıp UYAP Avukat Portal ya da Vatandaş Portal üzerinden göndermek isteyen avukatlar ve vatandaşlar.",
    how="Araç .docx dosyasındaki paragrafları, stilleri, numaralandırmayı ve tabloları okur, UDF'nin metin ve biçim yapısına yazar. Numaralı maddelerin numaraları metne çevrilerek korunur.",
