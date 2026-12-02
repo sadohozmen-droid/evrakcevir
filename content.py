@@ -39,8 +39,8 @@ TOOL_TEXT = {
    gets=["Her fatura için yazdırılabilir bir PDF", "Çok sayıda fatura için tek ZIP dosyası"],
    faq_override={}),
  "efatura-excel": dict(
-   title="e-Fatura XML Excel'e Aktarma – Toplu Fatura Listesi Çıkarın",
-   desc="e-Fatura ve e-Arşiv XML dosyalarını toplu olarak Excel'e aktarın. Fatura no, tarih, VKN, matrah, KDV ve tüm kalemler tek tabloda. Ücretsiz, dosya yüklenmez.",
+   title="e-Arşiv ve e-Fatura XML Excel'e Aktarma – Toplu, Ücretsiz",
+   desc="e-Arşiv ve e-Fatura XML dosyalarını ya da ZIP'i tek seferde Excel'e aktarın. Fatura no, tarih, VKN, matrah, KDV ve kalemler tek tabloda; dosya yüklenmez.",
    who="KDV beyannamesi öncesi alış faturalarını kontrol eden muhasebe büroları, cari mutabakat yapan işletmeler.",
    how="Araç her XML'den fatura başlığını (no, tarih, tip, senaryo, taraflar, VKN/TCKN, tutarlar, ETTN) ve tüm fatura kalemlerini okur. Tutarlar Excel'e sayı olarak yazılır; ilk satır sabitlenir ve filtre eklenir.",
    gets=["İki sayfalı bir Excel dosyası: Faturalar ve Kalemler", "Doğrudan toplanabilen ve filtrelenebilen tutar sütunları"],

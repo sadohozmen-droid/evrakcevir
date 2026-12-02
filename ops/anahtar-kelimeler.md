@@ -12,7 +12,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | eyp dosyası açma, eyp nasıl açılır | /eyp-dosyasi-acma/ | yayında |
 | imz dosyası açma, imz uzantılı dosya | /imz-dosyasi-acma/ | yayında |
 | e-fatura xml pdf çevirme, e-arşiv xml açma | /e-fatura-xml-pdf-cevirme/ | yayında |
-| e-fatura xml excel aktarma | /e-fatura-xml-excel-aktarma/ | yayında |
+| e-fatura xml excel aktarma, e-arşiv fatura excel aktarma | /e-fatura-xml-excel-aktarma/ | yayında |
 | kimlik ön arka tek sayfa | /kimlik-on-arka-tek-sayfa/ | yayında |
 | pdf birleştirme, e-devlet belgeleri birleştirme | /pdf-birlestirme/ | yayında |
 | pdf küçültme, pdf 2 mb altına düşürme | /pdf-kucultme/ | yayında |
@@ -26,7 +26,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | imz to pdf, imz pdf'e çevirme | /imz-dosyasi-acma/ (SSS) | yayında |
 | e-fatura xml dosyası nasıl açılır | /rehber/e-fatura-xml-dosyasi-nasil-acilir/ | yayında |
 | e-arşiv fatura pdf indirme | rehber | planlı |
-| uyap'a dilekçe nasıl gönderilir (genel) | rehber | planlı |
+| uyap'a dilekçe nasıl gönderilir, uyap vatandaş dilekçe gönderme, uyap'a pdf dilekçe | /rehber/uyap-dilekce-gonderme/ | yayında |
 | pdf'i e-devlet / başvuru için küçültme | rehber | planlı |
 | kimlik fotokopisi nasıl çekilir / yazdırılır | rehber | planlı |
 | udf dosyası telefonda açma (android, iphone) | /rehber/udf-dosyasi-telefonda-acma/ | yayında |
