@@ -21,7 +21,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | istifa dilekçesi örneği, istifa dilekçesi nasıl yazılır, istifa ihbar süresi | /istifa-dilekcesi/ | yayında |
 | bilgi edinme dilekçesi | /bilgi-edinme-dilekcesi/ | yayında |
 | eyp word'e çevirme, eyp to word | /eyp-dosyasi-acma/ (SSS) | yayında |
-| eyp dosyası nedir, kep ile gelen dosya açılmıyor | /rehber/eyp-dosyasi-nedir/ | yayında |
+| eyp dosyası nedir, eyp paketi nedir, eyp uzantı, kep ile gelen dosya açılmıyor | /rehber/eyp-dosyasi-nedir/ | yayında |
 | .imz dosyası nedir, e-imzalı belge nasıl açılır | /rehber/imz-dosyasi-nedir/ | yayında |
 | imz to pdf, imz pdf'e çevirme | /imz-dosyasi-acma/ (SSS) | yayında |
 | e-fatura xml dosyası nasıl açılır | /rehber/e-fatura-xml-dosyasi-nasil-acilir/ | yayında |
