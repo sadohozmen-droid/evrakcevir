@@ -28,7 +28,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | e-arşiv fatura pdf indirme | rehber | planlı |
 | uyap'a dilekçe nasıl gönderilir, uyap vatandaş dilekçe gönderme, uyap'a pdf dilekçe | /rehber/uyap-dilekce-gonderme/ | yayında |
 | pdf'i e-devlet / başvuru için küçültme | rehber | planlı |
-| kimlik fotokopisi nasıl çekilir / yazdırılır | rehber | planlı |
+| kimlik fotokopisi nasıl çekilir / yazdırılır, telefonla kimlik fotokopisi, yazıcıda kimlik kopyalama | /rehber/kimlik-fotokopisi-nasil-cekilir/ | yayında |
 | udf dosyası telefonda açma (android, iphone) | /rehber/udf-dosyasi-telefonda-acma/ | yayında |
 | e-smm xml açma, serbest meslek makbuzu xml pdf | rehber (önce araç testi) | planlı |
 | toplu e-fatura xml pdf, e-arşiv zip pdf'e çevirme | rehber | planlı |
