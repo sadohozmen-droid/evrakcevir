@@ -40,3 +40,6 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | eyp imzası nasıl doğrulanır, eyp imza geçerli mi | rehber (araç doğrulamaz; İmzager yolu anlatılır) | planlı |
 | e-arşiv fatura görüntüleme programı | /rehber/e-fatura-xml-dosyasi-nasil-acilir/ (SSS) | planlı |
 | tc kimlik kartı boyutu, kimlik boyutu kaç cm | /kimlik-on-arka-tek-sayfa/ (SSS) | yayında |
+| pdf 1 mb yapma, pdf 500 kb / 100 kb yapma (KB hedefli küçültme) | /pdf-kucultme/ (başlık/SSS; aracın özel hedef alanı zaten var) | planlı |
+| udf açmak için uyap hesabı gerekir mi, udf uzantısını pdf yapmak işe yarar mı | /rehber/udf-dosyasi-nasil-acilir/ ve /rehber/udf-dosyasi-acilmiyor/ (SSS) | planlı |
+| uyap doküman editörü e-imza atılamıyor, uyap e-imza ile giriş değişikliği | /rehber/uyap-dokuman-editoru-nedir/ (bölüm + SSS; yalnız uyap.gov.tr duyurusundan doğrulanarak) | planlı |
