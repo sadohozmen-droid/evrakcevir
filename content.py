@@ -74,8 +74,8 @@ TOOL_TEXT = {
    gets=["İmzalanıp işverene verilmeye hazır Word ya da PDF dilekçe"],
    faq_override={}),
  "bilgi": dict(
-   title="Bilgi Edinme Dilekçesi Örneği – 4982 Sayılı Kanun Başvurusu",
-   desc="4982 sayılı Bilgi Edinme Hakkı Kanunu kapsamında kamu kurumuna verilecek başvuru dilekçesini hazırlayın. İstediğiniz bilgileri yazın, Word ya da PDF indirin.",
+   title="Bilgi Edinme Dilekçesi Örneği – Hazır Word ve PDF İndir",
+   desc="Bilgi edinme dilekçesi örneğini doldurup Word ya da PDF indirin. 4982 sayılı Kanun'a dayalı hazır metin: kurum, istenen bilgiler, cevap adresi. Ücretsiz.",
    who="Bir kamu kurumunun faaliyetiyle ilgili bilgi ya da belge isteyen vatandaşlar, gazeteciler, dernekler.",
    how="Hazır metin, başvurunun 4982 sayılı Kanun'a dayandığını belirtir, istenen bilgileri madde madde sıralar ve cevabın gönderileceği adresi sorar. Kurumu, maddeleri ve bilgilerinizi yazmanız yeterlidir.",
    gets=["Kuruma verilmeye hazır Word ya da PDF başvuru dilekçesi"],

@@ -3,7 +3,7 @@ title: e-Fatura XML Dosyası Nasıl Açılır? Programsız PDF ve Excel
 h1: e-Fatura XML dosyası nasıl açılır?
 description: e-Fatura ve e-Arşiv XML dosyasını programsız açmanın yolları: faturayı kendi tasarımıyla PDF'e çevirme, Excel'e aktarma, ZIP içindeki faturalar ve sık hatalar.
 date: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 tools: efatura, efatura-excel
 ---
 e-Fatura XML dosyasını açmanın en kolay yolu, dosyayı faturanın kendi tasarımıyla PDF'e çevirmektir. [e-Fatura XML → PDF aracına](/e-fatura-xml-pdf-cevirme/) dosyayı bırakırsınız, fatura bilgisayarınızda ya da telefonunuzda okunur bir PDF olarak iner. Program kurmanız, üye olmanız gerekmez.
@@ -49,7 +49,7 @@ Faturalar e-postayla ya da portaldan toplu indirildiğinde ZIP olarak da gelebil
 
 ## e-Arşiv faturası ve e-İrsaliye XML'i de açılır mı?
 
-Evet. e-Arşiv fatura, alıcısı e-Fatura sistemine kayıtlı olmayan kişi ve firmalara düzenlenen elektronik faturadır; size XML olarak geldiyse aynı araçla açabilirsiniz. e-İrsaliye XML'i de PDF aracında desteklenir. Size PDF olarak gelen bir e-Arşiv faturası için ise çevirmeye gerek yoktur; PDF'i doğrudan açabilirsiniz.
+Evet. e-Arşiv fatura, alıcısı e-Fatura sistemine kayıtlı olmayan kişi ve firmalara düzenlenen elektronik faturadır; size XML olarak geldiyse aynı araçla açabilirsiniz. e-İrsaliye XML'i de PDF aracında desteklenir. Size PDF olarak gelen bir e-Arşiv faturası için ise çevirmeye gerek yoktur; PDF'i doğrudan açabilirsiniz. Faturanın PDF'ini nereden bulacağınızı bilmiyorsanız [e-Arşiv fatura PDF olarak nasıl indirilir](/rehber/e-arsiv-fatura-pdf-indirme/) rehberine bakın.
 
 ## Nelere dikkat edilmeli?
 

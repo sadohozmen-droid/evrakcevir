@@ -25,7 +25,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | .imz dosyası nedir, e-imzalı belge nasıl açılır | /rehber/imz-dosyasi-nedir/ | yayında |
 | imz to pdf, imz pdf'e çevirme | /imz-dosyasi-acma/ (SSS) | yayında |
 | e-fatura xml dosyası nasıl açılır | /rehber/e-fatura-xml-dosyasi-nasil-acilir/ | yayında |
-| e-arşiv fatura pdf indirme | rehber | planlı |
+| e-arşiv fatura pdf indirme, e-arşiv fatura indirme, adıma düzenlenen e-arşiv faturalar | /rehber/e-arsiv-fatura-pdf-indirme/ | yayında |
 | uyap'a dilekçe nasıl gönderilir, uyap vatandaş dilekçe gönderme, uyap'a pdf dilekçe | /rehber/uyap-dilekce-gonderme/ | yayında |
 | pdf'i e-devlet / başvuru için küçültme | rehber | planlı |
 | kimlik fotokopisi nasıl çekilir / yazdırılır, telefonla kimlik fotokopisi, yazıcıda kimlik kopyalama | /rehber/kimlik-fotokopisi-nasil-cekilir/ | yayında |
