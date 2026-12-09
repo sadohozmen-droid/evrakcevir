@@ -34,7 +34,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | toplu e-fatura xml pdf, e-arşiv zip pdf'e çevirme | rehber | planlı |
 | p7s dosyası nasıl açılır, smime.p7s nedir, p7m açma | /rehber/p7s-dosyasi-nasil-acilir/ | yayında |
 | uyap doküman editörü nedir, nasıl kurulur, javaw hatası | /rehber/uyap-dokuman-editoru-nedir/ | yayında |
-| şikâyet dilekçesi örneği | dilekçe sayfası | planlı |
+| şikâyet dilekçesi örneği, savcılığa şikâyet dilekçesi, şikâyet dilekçesi nasıl yazılır | /rehber/sikayet-dilekcesi-ornegi/ | yayında |
 | eyp pdf'e çevirme, eyp to pdf | /eyp-dosyasi-acma/ (SSS) | yayında |
 | udf dosyası açılmıyor, udf .zip olarak iniyor (indirme/uzantı sorunları) | /rehber/udf-dosyasi-acilmiyor/ (editör hataları ayrıntısı /rehber/uyap-dokuman-editoru-nedir/'de) | yayında |
 | eyp imzası nasıl doğrulanır, eyp imza geçerli mi | rehber (araç doğrulamaz; İmzager yolu anlatılır) | planlı |

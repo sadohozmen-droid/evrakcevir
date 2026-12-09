@@ -67,8 +67,8 @@ TOOL_TEXT = {
    gets=["Düzenlenebilir Word dosyası, yazdırılabilir PDF ya da UYAP için UDF"],
    faq_override={}),
  "istifa": dict(
-   title="İstifa Dilekçesi Nasıl Yazılır? Hazır Örnek, Word ve PDF",
-   desc="İstifa dilekçesi örneğini bilgilerinizle doldurup Word ya da PDF indirin. Bildirim (ihbar) süreleri, teslim şekli ve tazminat sorularının kısa cevapları burada.",
+   title="İstifa Dilekçesi Örneği – Doldurun, Word veya PDF İndirin",
+   desc="Hazır istifa dilekçesi örneğini adınız, işe giriş tarihiniz ve görevinizle doldurup üye olmadan Word ya da PDF indirin. İhbar süreleri ve teslim şekli burada.",
    who="Kendi isteğiyle işten ayrılmaya karar veren çalışanlar.",
    how="Hazır metin; işe giriş tarihinizi ve pozisyonunuzu, kendi isteğinizle istifa ettiğinizi, yasal bildirim süresine uyulacağını ve ücret, yıllık izin gibi alacaklarınızın ödenmesi talebini içerir. Noktalı yerleri doldurup bilgilerinizi eklersiniz.",
    gets=["İmzalanıp işverene verilmeye hazır Word ya da PDF dilekçe"],
