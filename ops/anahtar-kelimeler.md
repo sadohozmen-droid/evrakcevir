@@ -13,7 +13,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | imz dosyası açma, imz uzantılı dosya | /imz-dosyasi-acma/ | yayında |
 | e-fatura xml pdf çevirme, e-arşiv xml açma | /e-fatura-xml-pdf-cevirme/ | yayında |
 | e-fatura xml excel aktarma, e-arşiv fatura excel aktarma | /e-fatura-xml-excel-aktarma/ | yayında |
-| kimlik ön arka tek sayfa | /kimlik-on-arka-tek-sayfa/ | yayında |
+| kimlik ön arka tek sayfa, sürücü belgesi / ehliyet ön arka tek dosya | /kimlik-on-arka-tek-sayfa/ (SSS) | yayında |
 | pdf birleştirme, e-devlet belgeleri birleştirme | /pdf-birlestirme/ | yayında |
 | pdf küçültme, pdf 2 mb altına düşürme | /pdf-kucultme/ | yayında |
 | pdf sayfa silme, pdf'den sayfa silme, pdf sayfa ayırma, pdf sayfa çıkartma | /pdf-sayfa-ayirma/ | yayında |
