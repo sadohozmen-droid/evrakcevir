@@ -82,7 +82,7 @@ TOOL_TEXT = {
    faq_override={}),
  "kimlik": dict(
    title="TC Kimlik Ön ve Arka Yüzü Tek Sayfa PDF – Gerçek Boyut",
-   desc="TC kimlik kartının ön ve arka yüzünü tek A4 sayfaya, gerçek boyutunda (8,56 × 5,4 cm) yerleştirip PDF yapın. Ücretsiz, telefonda çalışır, fotoğraf yüklenmez.",
+   desc="TC kimliğin veya ehliyetin ön ve arka yüzünü tek A4 sayfaya, gerçek boyutta (8,56 × 5,4 cm) yerleştirip PDF yapın. Ücretsiz, telefonda çalışır, dosya yüklenmez.",
    who="İş başvurusu, banka, okul ya da resmî kurum için kimlik fotokopisi hazırlayanlar.",
    how="İki fotoğraf A4 sayfaya alt alta yerleştirilir. Gerçek boyut seçeneğinde her yüz 85,6 × 54 mm'lik alana sığdırılır; yazdırma ölçeği %100 seçildiğinde kartın kendi ölçüsünde çıkar. İsterseniz siyah-beyaz fotokopi görünümü verilir.",
    gets=["Yazdırılmaya hazır, tek sayfalık PDF"],
