@@ -23,11 +23,11 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | eyp word'e çevirme, eyp to word | /eyp-dosyasi-acma/ (SSS) | yayında |
 | eyp dosyası nedir, eyp paketi nedir, eyp uzantı, kep ile gelen dosya açılmıyor, kepten gelen evrak nasıl açılır, kep dosyası nasıl açılır | /rehber/eyp-dosyasi-nedir/ | yayında |
 | .imz dosyası nedir, e-imzalı belge nasıl açılır | /rehber/imz-dosyasi-nedir/ | yayında |
-| imz to pdf, imz pdf'e çevirme | /imz-dosyasi-acma/ (SSS) | yayında |
+| imz to pdf, imz pdf'e çevirme, imz word'e çevirme, telefonda imz açma | /imz-dosyasi-acma/ (SSS) | yayında |
 | e-fatura xml dosyası nasıl açılır | /rehber/e-fatura-xml-dosyasi-nasil-acilir/ | yayında |
 | e-arşiv fatura pdf indirme, e-arşiv fatura indirme, adıma düzenlenen e-arşiv faturalar | /rehber/e-arsiv-fatura-pdf-indirme/ | yayında |
 | uyap'a dilekçe nasıl gönderilir, uyap vatandaş dilekçe gönderme, uyap'a pdf dilekçe | /rehber/uyap-dilekce-gonderme/ | yayında |
-| pdf'i e-devlet / başvuru için küçültme | rehber | planlı |
+| pdf'i e-devlet / başvuru için küçültme, başvuru pdf boyut sınırı, pdf kb sınırına küçültme | /rehber/basvuru-icin-pdf-kucultme/ | yayında |
 | kimlik fotokopisi nasıl çekilir / yazdırılır, telefonla kimlik fotokopisi, yazıcıda kimlik kopyalama | /rehber/kimlik-fotokopisi-nasil-cekilir/ | yayında |
 | udf dosyası telefonda açma (android, iphone) | /rehber/udf-dosyasi-telefonda-acma/ | yayında |
 | e-smm xml açma, serbest meslek makbuzu xml pdf | rehber (önce araç testi) | planlı |

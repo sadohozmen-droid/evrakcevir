@@ -219,6 +219,7 @@ TOOLS = [
               "Önce kalite kaybı olmayan küçültme denenir. Yetmezse sayfalar görüntüye çevrilip çözünürlük kademeli olarak düşürülür ve sınırın altına inen ilk, yani en kaliteli sonuç verilir."],
        faq=[("PDF küçültünce kalite düşer mi?", "Önce kayıpsız küçültme denenir. Yetmezse sayfalar görüntüye çevrilir. Bu durumda metin seçilemez ama belge okunur kalır. Araç hedefe inen en yüksek kaliteli sonucu seçer."),
             ("Sınırın altına inemedi, ne yapabilirim?", "\"Siyah-beyaz yap\" seçeneğini açın. Hâlâ inmiyorsa belgeyi parçalara ayırıp ayrı ayrı yüklemeyi deneyin."),
+            ("Başvuru sistemi küçülen dosyayı yine reddediyor, ne yapmalıyım?", "Sistem 1 MB'ı 1.000 KB sayıyor olabilir. \"Başka\"yı seçip bir alt değeri (örneğin 1 MB yerine 0,9 MB) yazın ve yeniden küçültün. Sınırın KB ile verildiği durumlar ve e-Devlet belgelerinde karekod kontrolü [başvuru için PDF küçültme](/rehber/basvuru-icin-pdf-kucultme/) rehberinde."),
             ("Dosyam yükleniyor mu?", "Hayır. Küçültme tarayıcınızda yapılır, dosya hiçbir sunucuya gönderilmez.")]),
 ]
 
@@ -236,10 +237,12 @@ TOOLS += [
        faq=[(".imz dosyası nasıl açılır?", "Dosyayı bu sayfaya bırakmanız yeterli. İçindeki belge çıkarılır ve normal bir PDF ya da Word dosyası olarak indirilir. İmzager veya benzeri bir e-imza programı kurmanız gerekmez."),
             ("İMZ dosyası PDF'e nasıl çevrilir?", "Dosyayı bu sayfaya bırakın. İçindeki belge PDF ise doğrudan PDF olarak iner. Belge UDF ise UDF → PDF aracıyla PDF'e çevirebilirsiniz; Word ise Word dosyası olarak iner, Word'den PDF'e çeviri bu sitede yok."),
             ("İmzanın geçerli olup olmadığını gösteriyor mu?", "Hayır. Araç imzalayanın adını ve imza zamanını gösterir ama sertifika geçerliliğini ve imzanın bütünlüğünü doğrulamaz. Hukuki doğrulama için İmzager gibi bir e-imza programı kullanın."),
-            ("İMZ dosyası nedir?", ".imz, e-imzalı belgenin imzayla birlikte saklandığı dosyadır: asıl belge (PDF, Word, UDF, XML), imzalayanın sertifikası ve imza bilgisi aynı zarfın içindedir. Ayrıntılar .imz dosyası nedir rehberimizde."),
+            ("İMZ dosyası nedir?", ".imz, e-imzalı belgenin imzayla birlikte saklandığı dosyadır: asıl belge (PDF, Word, UDF, XML), imzalayanın sertifikası ve imza bilgisi aynı zarfın içindedir. Ayrıntılar [.imz dosyası nedir](/rehber/imz-dosyasi-nedir/) rehberimizde."),
             ("Açmak için e-imza kartı gerekir mi?", "Hayır. Kart ve kart okuyucu yalnızca imzalamak için gerekir. Belgeyi okumak için dosyayı bu sayfaya bırakmanız yeterli; telefonda da çalışır."),
-            (".p7s ve .p7m dosyaları da açılıyor mu?", "Evet. Bunlar .imz ile aynı türden (CMS/CAdES) imza dosyalarıdır. Yalnız e-postadaki smime.p7s gibi belgeyi içermeyen ayrık imzalarda açılacak belge yoktur; şifreli .p7m dosyaları da açılmaz. Ayrıntılar .p7s dosyası nasıl açılır rehberimizde."),
-            ("İçinden UDF çıktı, ne yapmalıyım?", "UDF → PDF aracıyla çıkan UDF dosyasını PDF'e çevirebilirsiniz."),
+            (".p7s ve .p7m dosyaları da açılıyor mu?", "Evet. Bunlar .imz ile aynı türden (CMS/CAdES) imza dosyalarıdır. Yalnız e-postadaki smime.p7s gibi belgeyi içermeyen ayrık imzalarda açılacak belge yoktur; şifreli .p7m dosyaları da açılmaz. Ayrıntılar [.p7s dosyası nasıl açılır](/rehber/p7s-dosyasi-nasil-acilir/) rehberimizde."),
+            ("İçinden UDF çıktı, ne yapmalıyım?", "Çıkan UDF dosyasını [UDF → PDF](/udf-pdf-cevirme/) aracıyla PDF'e, [UDF → Word](/udf-word-cevirme/) aracıyla Word'e çevirebilirsiniz. UDF'nin ne olduğu [UDF dosyası nasıl açılır](/rehber/udf-dosyasi-nasil-acilir/) rehberinde."),
+            ("İMZ dosyası Word'e nasıl çevrilir?", "İMZ dosyasının içindeki belge Word ise dosyayı bu sayfaya bırakmanız yeterli; belge Word dosyası olarak iner. İçinden UDF çıkarsa [UDF → Word](/udf-word-cevirme/) aracını kullanın. İçinden PDF çıkarsa PDF'ten Word'e çeviri bu sitede yok."),
+            ("Telefonda .imz dosyası nasıl açılır?", "Telefonda .imz dosyasını açmak için bu sayfayı telefon tarayıcısında açın, dosyayı \"Dosyalar\" uygulamasından ya da indirilenlerden seçin ve \"Belgeyi çıkar\"a basın. Uygulama kurmanız gerekmez; içindeki belge telefonunuza iner."),
             ("Dosyam bir yere gönderiliyor mu?", "Hayır. İşlem tarayıcınızda yapılır.")]),
   dict(id="eyp", slug="eyp-dosyasi-acma", tag="KEP", card="EYP dosyası açma", fmt=(".eyp", ".pdf"), libs=["jszip"],
        title="EYP Dosyası Açma – e-Yazışma Paketini Programsız Aç",
