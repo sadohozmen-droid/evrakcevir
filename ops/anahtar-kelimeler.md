@@ -6,7 +6,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 |---|---|---|
 | udf pdf çevirme, udf to pdf | /udf-pdf-cevirme/ | yayında |
 | udf dosyası nasıl açılır, udf açma | /rehber/udf-dosyasi-nasil-acilir/ | yayında |
-| udf word çevirme | /udf-word-cevirme/ | yayında |
+| udf word çevirme, udf to word | /udf-word-cevirme/ | yayında |
 | word udf çevirme, word'ü udf yapma, word to udf, word udf dönüştürücü | /word-udf-cevirme/ | yayında |
 | pdf udf çevirme | /pdf-udf-cevirme/ | yayında |
 | eyp dosyası açma, eyp nasıl açılır | /eyp-dosyasi-acma/ | yayında |
@@ -43,3 +43,4 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | pdf 1 mb yapma, pdf 500 kb / 100 kb yapma (KB hedefli küçültme) | /pdf-kucultme/ (başlık/SSS; aracın özel hedef alanı zaten var) | planlı |
 | udf açmak için uyap hesabı gerekir mi, udf uzantısını pdf yapmak işe yarar mı | /rehber/udf-dosyasi-nasil-acilir/ ve /rehber/udf-dosyasi-acilmiyor/ (SSS) | planlı |
 | uyap doküman editörü e-imza atılamıyor, uyap e-imza ile giriş değişikliği | /rehber/uyap-dokuman-editoru-nedir/ (bölüm + SSS; yalnız uyap.gov.tr duyurusundan doğrulanarak) | planlı |
+| eyp nasıl oluşturulur, ptt kep eyp oluşturma | rehber ya da /rehber/eyp-dosyasi-nedir/ (SSS; araç EYP oluşturmaz, yalnız KEP sağlayıcısının resmî yardım sayfasından doğrulanarak) | planlı |
