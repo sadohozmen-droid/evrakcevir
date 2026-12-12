@@ -44,3 +44,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | udf açmak için uyap hesabı gerekir mi, udf uzantısını pdf yapmak işe yarar mı | /rehber/udf-dosyasi-nasil-acilir/ ve /rehber/udf-dosyasi-acilmiyor/ (SSS) | planlı |
 | uyap doküman editörü e-imza atılamıyor, uyap e-imza ile giriş değişikliği | /rehber/uyap-dokuman-editoru-nedir/ (bölüm + SSS; yalnız uyap.gov.tr duyurusundan doğrulanarak) | planlı |
 | eyp nasıl oluşturulur, ptt kep eyp oluşturma | rehber ya da /rehber/eyp-dosyasi-nedir/ (SSS; araç EYP oluşturmaz, yalnız KEP sağlayıcısının resmî yardım sayfasından doğrulanarak) | planlı |
+| toplu udf pdf çevirme, uyap zip'indeki udf'leri pdf yapma, e-imzalı udf pdf'e çevrilince imza ne olur | /udf-pdf-cevirme/ (SSS; ZIP girişi araçta yoksa önce araç fikri 12) | planlı |
+| indirilecek kdv listesi excel, e-fatura xml'den kdv listesi | /e-fatura-xml-excel-aktarma/ (SSS; liste biçimi yalnız gib.gov.tr / İVD duyurusundan doğrulanarak; araç fikri 13) | planlı |
+| e-defter berat dosyası görüntüleme, e-defter xml açma | yeni sayfa ancak araç fikri 14 yapılırsa; yapılmazsa açılmaz | planlı |
+| eyp görüntüleyici, eyp üst yazı ve ekleri indirme, şifreli eyp açılmıyor | /eyp-dosyasi-acma/ (başlık/SSS) | planlı |
