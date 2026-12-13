@@ -329,6 +329,7 @@ TOOLS += [
        about=["Taranmış dosyalardaki boş arka yüzler, dosya boyutunu gereksiz yere büyütür ve başvuru sistemlerinin sınırına takılır. Bu sayfaları silmek, sıkıştırmadan önce kalite kaybı olmadan boyut düşürmenin en temiz yoludur.",
               "Uzun bir belgeyi bölümlere ayırmak ya da yalnızca gereken sayfaları ayrı bir PDF olarak almak için de aynı aracı kullanabilirsiniz."],
        faq=[("PDF'ten sayfa nasıl silinir?", "PDF'i bu sayfaya ekleyin, \"sayfaları sil\"i seçin, silinecek sayfa numaralarını yazın (örneğin 3 ya da 2, 5-7) ve \"Uygula\"ya basın. Kalan sayfalardan oluşan yeni PDF iner."),
+            ("PDF'den sayfa nasıl çıkarılır?", "İhtiyacınız olan sayfaları ayrı bir PDF olarak almak için \"Sadece bunları al\"ı seçin, sayfa numaralarını yazın (örneğin 3 ya da 5-8) ve \"Uygula\"ya basın. Yalnızca bu sayfalardan oluşan yeni bir PDF iner; asıl dosyanız değişmez. Her sayfayı ayrı dosya yapmak için \"Her sayfa ayrı\"yı seçin."),
             ("Sayfa numaralarını nasıl yazarım?", "Virgülle ayırın. Tek sayfa için 4, aralık için 2-6, belirli sayfadan sona kadar için 10- yazın."),
             ("Birden fazla sayfayı aynı anda silebilir miyim?", "Evet. Numaraları virgülle ve aralıklarla tek seferde yazın; örneğin 2, 4, 8-10 yazarsanız bu sayfaların hepsi birlikte silinir."),
             ("Sayfa silince kalite düşer mi?", "Hayır. Kalan sayfalar olduğu gibi kopyalanır, metin ve görüntü kalitesi değişmez."),
