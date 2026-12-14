@@ -3,7 +3,7 @@ title: İMZ Dosyası Nedir? e-İmzalı .imz Belge Nasıl Açılır
 h1: .imz dosyası nedir, e-imzalı belge nasıl açılır?
 description: .imz dosyası, asıl belgeyi ve elektronik imzayı birlikte taşıyan bir zarftır. İçindeki PDF ya da Word belgeyi programsız çıkarmanın kolay yolu bu rehberde.
 date: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-14
 tools: imz, eyp, udf-pdf
 ---
 .imz dosyası, elektronik imzayla imzalanmış bir belgenin, imzayla birlikte tek dosyada saklanmış hâlidir: asıl belge (PDF, Word, UDF ya da XML) imza bilgisinin içine paketlenir. Bilgisayarınız bu uzantıyı tanımadığı için dosya çift tıklayınca açılmaz. İçindeki belgeyi okumanın en kolay yolu, dosyayı [İMZ dosyası açma aracına](/imz-dosyasi-acma/) bırakıp çıkan belgeyi indirmektir.
@@ -61,7 +61,7 @@ En sık nedenler şunlardır:
 
 Güvenli elektronik imza, 5070 sayılı Elektronik İmza Kanunu'nun 5. maddesine göre **elle atılan imza ile aynı hukuki sonucu doğurur**. Aynı madde, kanunların resmî şekle ya da özel bir merasime bağladığı işlemlerin ve teminat sözleşmelerinin güvenli elektronik imzayla yapılamayacağını da belirtir.
 
-İmzanın gerçekten geçerli olup olmadığını (sertifikanın geçerliliği, belgenin imzadan sonra değişmediği) anlamak için bir **e-imza programı** gerekir. Örneğin TÜBİTAK BİLGEM'in geliştirdiği İmzager, imzalı belgelerin imzalarını görüntüleme ve doğrulama işlevine sahiptir.
+İmzanın gerçekten geçerli olup olmadığını (sertifikanın geçerliliği, belgenin imzadan sonra değişmediği) anlamak için bir **e-imza programı** gerekir. Örneğin TÜBİTAK BİLGEM'in geliştirdiği İmzager, imzalı belgelerin imzalarını görüntüleme ve doğrulama işlevine sahiptir. Doğrulamanın neye baktığı ve sonuçların anlamı [e-imzalı belge nasıl doğrulanır?](/rehber/e-imza-dogrulama/) rehberinde.
 
 Evrakçevir'in İMZ aracı imzalayanın adını ve imza zamanını **gösterir**, ama imzanın hukuki geçerliliğini **doğrulamaz**. Çıkardığınız PDF, belgeyi okumanız için bir kopyadır; bir yere resmî olarak sunacaksanız .imz dosyasının aslını saklayın.
 

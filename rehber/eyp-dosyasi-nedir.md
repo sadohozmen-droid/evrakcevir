@@ -3,7 +3,7 @@ title: EYP Dosyası Nedir? KEP ile Gelen Paket Nasıl Açılır
 h1: EYP dosyası nedir, nasıl açılır?
 description: EYP, kamu kurumlarının resmî yazıyı ve eklerini tek dosyada gönderdiği e-Yazışma Paketidir. KEP ile gelen .eyp dosyasını programsız açmanın yolu burada.
 date: 2026-11-16
-updated: 2026-11-18
+updated: 2026-12-14
 tools: eyp, imz, udf-pdf
 ---
 EYP dosyası, bir kamu kurumunun resmî yazıyı, eklerini ve belgenin bilgilerini tek pakette gönderdiği **e-Yazışma Paketi**dir. Bilgisayarınız bu uzantıyı tanımadığı için çift tıklayınca açılmaz. Paketi programsız açmanın en kolay yolu, dosyayı [EYP açma aracına](/eyp-dosyasi-acma/) bırakıp üst yazıyı ve ekleri ayrı ayrı indirmektir.
@@ -70,7 +70,7 @@ Evet, açılır. Telefonun tarayıcısında EYP açma aracını açıp dosyayı 
 Şifreli paket yalnızca alıcı kurumun şifre çözme anahtarıyla açılabilir. Genel araçlar bu paketleri açamaz; böyle bir durumda gönderen kurumla iletişime geçin.
 
 ### EYP açma aracı imzanın geçerliliğini kontrol ediyor mu?
-Hayır. Araç paketin içeriğini açar ama elektronik imzanın hukuki geçerliliğini doğrulamaz. İmza doğrulaması için e-imza programlarını kullanmanız gerekir.
+Hayır. Araç paketin içeriğini açar ama elektronik imzanın hukuki geçerliliğini doğrulamaz. İmza doğrulaması için e-imza programlarını kullanmanız gerekir; adımlar [e-imzalı belge nasıl doğrulanır?](/rehber/e-imza-dogrulama/) rehberinde.
 
 ### Dosyam bir sunucuya gönderiliyor mu?
 Hayır. Evrakçevir'de paket tarayıcınızın içinde açılır ve hiçbir sunucuya yüklenmez.

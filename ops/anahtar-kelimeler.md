@@ -37,7 +37,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | şikâyet dilekçesi örneği, savcılığa şikâyet dilekçesi, şikâyet dilekçesi nasıl yazılır | /rehber/sikayet-dilekcesi-ornegi/ | yayında |
 | eyp pdf'e çevirme, eyp to pdf | /eyp-dosyasi-acma/ (SSS) | yayında |
 | udf dosyası açılmıyor, udf .zip olarak iniyor (indirme/uzantı sorunları) | /rehber/udf-dosyasi-acilmiyor/ (editör hataları ayrıntısı /rehber/uyap-dokuman-editoru-nedir/'de) | yayında |
-| eyp imzası nasıl doğrulanır, eyp imza geçerli mi | rehber (araç doğrulamaz; İmzager yolu anlatılır) | planlı |
+| e-imza doğrulama, e-imzalı belge nasıl doğrulanır, eyp imzası nasıl doğrulanır, eyp imza geçerli mi | /rehber/e-imza-dogrulama/ (araç doğrulamaz; doğrulama mantığı ve program yolu anlatılır) | yayında |
 | e-arşiv fatura görüntüleme programı | /rehber/e-fatura-xml-dosyasi-nasil-acilir/ (SSS) | planlı |
 | tc kimlik kartı boyutu, kimlik boyutu kaç cm | /kimlik-on-arka-tek-sayfa/ (SSS) | yayında |
 | pdf 1 mb yapma, pdf 500 kb / 100 kb yapma (KB hedefli küçültme) | /pdf-kucultme/ (başlık/SSS; aracın özel hedef alanı zaten var) | planlı |
@@ -47,4 +47,4 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | toplu udf pdf çevirme, uyap zip'indeki udf'leri pdf yapma, e-imzalı udf pdf'e çevrilince imza ne olur | /udf-pdf-cevirme/ (SSS; ZIP girişi araçta yoksa önce araç fikri 12) | planlı |
 | indirilecek kdv listesi excel, e-fatura xml'den kdv listesi | /e-fatura-xml-excel-aktarma/ (SSS; liste biçimi yalnız gib.gov.tr / İVD duyurusundan doğrulanarak; araç fikri 13) | planlı |
 | e-defter berat dosyası görüntüleme, e-defter xml açma | yeni sayfa ancak araç fikri 14 yapılırsa; yapılmazsa açılmaz | planlı |
-| eyp görüntüleyici, eyp üst yazı ve ekleri indirme, şifreli eyp açılmıyor | /eyp-dosyasi-acma/ (başlık/SSS) | planlı |
+| eyp görüntüleyici, eyp üst yazı ve ekleri indirme, şifreli eyp açılmıyor | /eyp-dosyasi-acma/ (başlık/SSS) | yayında |
