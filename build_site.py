@@ -288,6 +288,7 @@ TOOLS += [
        faq=[("Dilekçede hangi bilgiler olmalı?", "Makam, konu, açık bir talep, tarih, ad soyad, imza ve adres. Kurum isterse T.C. kimlik numarası ve telefon da eklenir. Ek belge varsa \"Ekler\" başlığı altında sıralanır."),
             ("Dilekçe hangi yazı tipiyle yazılır?", "Araç, resmî yazışmalarda yaygın olan Times New Roman 12 punto kullanır."),
             ("Şikâyet dilekçesi nasıl yazılır?", "Şikâyet dilekçesine makamı, kimlik ve adres bilgilerinizi, biliniyorsa şikâyet ettiğiniz kişiyi, olayı ve tarihini, delillerinizi ve sonuçta ne istediğinizi yazarsınız. Savcılığa verilecek dilekçe için doldurulabilir örnek metni [şikâyet dilekçesi örneği](/rehber/sikayet-dilekcesi-ornegi/) rehberinde bulabilir, bu araca yapıştırıp Word ya da PDF indirebilirsiniz."),
+            ("İstifa ya da bilgi edinme dilekçesi için hazır metin var mı?", "Evet. İşten ayrılmak için [istifa dilekçesi örneği](/istifa-dilekcesi/), bir kamu kurumundan bilgi ya da belge istemek için [bilgi edinme dilekçesi](/bilgi-edinme-dilekcesi/) sayfasındaki hazır metni bilgilerinizle doldurup Word ya da PDF olarak indirebilirsiniz."),
             ("e-Devlet üzerinden dilekçe verebilir miyim?", "Birçok kurum e-Devlet üzerinden başvuru kabul eder. Kurumun e-Devlet hizmeti yoksa dilekçeyi yazdırıp imzalayarak elden ya da posta ile verebilirsiniz.")]),
   dict(id="istifa", slug="istifa-dilekcesi", tag="Dilekçe", card="İstifa dilekçesi", fmt=("form", ".docx .pdf"), libs=DL_LIBS,
        title="İstifa Dilekçesi Örneği 2026 – Word ve PDF Olarak Hazırla",
