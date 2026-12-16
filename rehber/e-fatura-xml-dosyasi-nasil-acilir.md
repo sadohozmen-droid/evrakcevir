@@ -1,12 +1,12 @@
 ---
 title: e-Fatura XML Dosyası Nasıl Açılır? Programsız PDF ve Excel
 h1: e-Fatura XML dosyası nasıl açılır?
-description: e-Fatura ve e-Arşiv XML dosyasını programsız açmanın yolları: faturayı kendi tasarımıyla PDF'e çevirme, Excel'e aktarma, ZIP içindeki faturalar ve sık hatalar.
+description: e-Fatura ve e-Arşiv XML dosyasını programsız açmanın yolları: faturayı okunur PDF'e çevirme, Excel'e aktarma, ZIP içindeki faturaları toplu açma ve sık hatalar.
 date: 2026-11-20
-updated: 2026-12-07
+updated: 2026-12-16
 tools: efatura, efatura-excel
 ---
-e-Fatura XML dosyasını açmanın en kolay yolu, dosyayı faturanın kendi tasarımıyla PDF'e çevirmektir. [e-Fatura XML → PDF aracına](/e-fatura-xml-pdf-cevirme/) dosyayı bırakırsınız, fatura bilgisayarınızda ya da telefonunuzda okunur bir PDF olarak iner. Program kurmanız, üye olmanız gerekmez.
+e-Fatura XML dosyasını açmanın en kolay yolu, dosyayı okunur bir PDF'e çevirmektir. [e-Fatura XML → PDF aracına](/e-fatura-xml-pdf-cevirme/) dosyayı bırakırsınız, fatura bilgisayarınızda ya da telefonunuzda okunur bir PDF olarak iner. Program kurmanız, üye olmanız gerekmez.
 
 ## e-Fatura XML dosyası nedir?
 
@@ -22,7 +22,7 @@ XML dosyasını çift tıkladığınızda Windows onu genellikle tarayıcıda ya
 
 | Yol | Ne işe yarar | Program gerekir mi? |
 |---|---|---|
-| PDF'e çevirmek | Faturayı aslındaki görünümüyle okumak, yazdırmak, e-postayla iletmek | Hayır |
+| PDF'e çevirmek | Faturayı okumak, yazdırmak, e-postayla iletmek | Hayır |
 | Excel'e aktarmak | Çok sayıda faturayı tek tabloda listelemek, toplamak, kontrol etmek | Hayır |
 | Görüntüleyici programı ya da muhasebe yazılımı | Faturayı kayıtlı olduğunuz sistem içinde açmak | Evet |
 
@@ -33,7 +33,7 @@ XML dosyasını çift tıkladığınızda Windows onu genellikle tarayıcıda ya
 3. Görünüm olarak "Faturanın kendi tasarımı"nı seçili bırakın.
 4. "PDF'e dönüştür" düğmesine basın, PDF'i indirin.
 
-Araç XML'in içindeki tasarımı bulup uygular, bu yüzden fatura satıcının hazırladığı düzende görünür. Tasarım bulunamazsa satıcı, alıcı, kalemler, KDV ve toplamları gösteren sade bir şablon kullanılır. Dönüşüm tarayıcınızda yapılır; fatura bilgileri hiçbir sunucuya gönderilmez.
+Tarayıcınız XSLT'yi destekliyorsa araç XML'in içindeki tasarımı uygular ve fatura satıcının hazırladığı düzende görünür. Tasarım yoksa ya da tarayıcı desteklemiyorsa (güncel Chrome, 158 ve sonrası) satıcı, alıcı, kalemler, KDV ve toplamları gösteren sade bir şablon kullanılır. Dönüşüm tarayıcınızda yapılır; fatura bilgileri hiçbir sunucuya gönderilmez.
 
 ### 2. Yol: Faturaları Excel'e aktarın
 
@@ -45,7 +45,7 @@ GİB, e-Fatura dosyalarını görüntülemek için "e-Fatura Görüntüleyici" a
 
 ## ZIP içinde gelen faturalar nasıl açılır?
 
-Faturalar e-postayla ya da portaldan toplu indirildiğinde ZIP olarak da gelebilir. ZIP'i açmanıza gerek yok: dosyayı doğrudan [PDF aracına](/e-fatura-xml-pdf-cevirme/) ya da [Excel aracına](/e-fatura-xml-excel-aktarma/) bırakın. Araç içindeki XML faturaları bulur ve hepsini birlikte işler. Birden çok faturayı çevirdiğinizde PDF'leri tek ZIP olarak indirebilirsiniz.
+Faturalar e-postayla ya da portaldan toplu indirildiğinde ZIP olarak da gelebilir. ZIP'i açmanıza gerek yok: dosyayı doğrudan [PDF aracına](/e-fatura-xml-pdf-cevirme/) ya da [Excel aracına](/e-fatura-xml-excel-aktarma/) bırakın. Araç içindeki XML faturaları bulur ve hepsini birlikte işler. Birden çok faturayı çevirdiğinizde PDF'leri tek ZIP olarak indirebilirsiniz. Hepsini tek PDF'te birleştirme ve yazdırma adımları [toplu e-Fatura XML'i PDF'e çevirme](/rehber/toplu-e-fatura-xml-pdf/) rehberinde.
 
 ## e-Arşiv faturası ve e-İrsaliye XML'i de açılır mı?
 
@@ -72,7 +72,7 @@ Evrakçevir'de dönüşüm tarayıcınızda yapılır ve fatura verileri hiçbir
 Hayır, faturanın asıl kaydı XML dosyasıdır. PDF okumak, yazdırmak ve paylaşmak içindir; saklama yükümlülüğü için XML dosyasını koruyun.
 
 ### Fatura PDF'te farklı görünüyor, neden?
-XML içinde tasarım (XSLT) yoksa ya da okunamazsa araç sade bir şablon kullanır. Bilgiler aynıdır, yalnızca görünüm satıcının tasarımından farklıdır.
+XML içinde tasarım (XSLT) yoksa ya da tarayıcınız XSLT'yi desteklemiyorsa araç sade bir şablon kullanır. Chrome bu desteği 158 sürümüyle kaldırdı. Satıcı, alıcı, kalemler, KDV ve toplamlar şablonda bulunur; logo, karekod ve satıcının düzeni bulunmaz.
 
 ### Faturadaki kalemleri Excel'e nasıl alırım?
 [e-Fatura XML → Excel aracına](/e-fatura-xml-excel-aktarma/) XML ya da ZIP dosyalarını bırakın. Kalemler ayrı bir sayfada, her satırda bir mal veya hizmet olacak şekilde listelenir.

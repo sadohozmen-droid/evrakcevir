@@ -3,7 +3,7 @@ title: e-Arşiv Fatura PDF İndirme: XML ve ZIP'i PDF Yapma
 h1: e-Arşiv fatura PDF olarak nasıl indirilir?
 description: e-Arşiv faturanın PDF'ini e-postadan, alışveriş sitesinden ya da satıcıdan alma yolları; elinizde XML veya ZIP varsa programsız PDF'e çevirme adımları.
 date: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-16
 tools: efatura, efatura-excel, birlestir
 ---
 e-Arşiv faturanın PDF'ini, faturanın size ulaştığı yerden indirirsiniz: e-postadaki ekten ya da bağlantıdan, alışveriş yaptığınız sitenin sipariş sayfasından ya da doğrudan satıcıdan. Elinize PDF yerine XML ya da ZIP dosyası geçtiyse onu [e-Fatura XML → PDF aracıyla](/e-fatura-xml-pdf-cevirme/) programsız PDF'e çevirebilirsiniz. Aşağıda her durumu adım adım anlatıyoruz.
@@ -36,7 +36,7 @@ E-postadaki ek `.xml` uzantılıysa ya da indirdiğiniz dosya bir `.zip` ise şu
 3. Görünüm olarak "Faturanın kendi tasarımı"nı seçili bırakın.
 4. "PDF'e dönüştür" düğmesine basın ve PDF'i indirin. Birden çok fatura varsa hepsini tek ZIP olarak indirebilirsiniz.
 
-Araç, XML'in içine gömülü fatura tasarımını bulup uygular; fatura satıcının hazırladığı düzende görünür. Tasarım bulunamazsa satıcı, alıcı, kalemler, KDV ve toplamları gösteren sade bir şablon kullanılır. Dönüşüm tarayıcınızda yapılır, fatura bilgileri hiçbir sunucuya gönderilmez. XML dosyasının yapısını merak ediyorsanız [e-Fatura XML dosyası nasıl açılır](/rehber/e-fatura-xml-dosyasi-nasil-acilir/) rehberine bakın.
+Tarayıcınız XSLT'yi destekliyorsa araç, XML'in içine gömülü fatura tasarımını uygular ve fatura satıcının hazırladığı düzende görünür. Tasarım yoksa ya da tarayıcı desteklemiyorsa (güncel Chrome, 158 ve sonrası) satıcı, alıcı, kalemler, KDV ve toplamları gösteren sade bir şablon kullanılır. Dönüşüm tarayıcınızda yapılır, fatura bilgileri hiçbir sunucuya gönderilmez. XML dosyasının yapısını merak ediyorsanız [e-Fatura XML dosyası nasıl açılır](/rehber/e-fatura-xml-dosyasi-nasil-acilir/) rehberine bakın.
 
 ## Adıma düzenlenen e-Arşiv faturaları nereden görebilirim?
 
@@ -76,7 +76,7 @@ GİB'in İnteraktif Vergi Dairesi kılavuzunda anlatılan "E-Arşiv Faturalarım
 XML dosyasını [e-Fatura XML → PDF aracına](/e-fatura-xml-pdf-cevirme/) bırakıp PDF'e çevirerek açabilirsiniz. Çift tıkladığınızda kod görünmesi dosyanın bozuk olduğu anlamına gelmez; tarayıcı faturanın tasarımını uygulamadığı için ham veriyi gösterir.
 
 ### Birden fazla e-Arşiv faturayı toplu PDF yapabilir miyim?
-Evet. Birden çok XML dosyasını aynı anda seçebilir ya da hepsini içeren ZIP'i bırakabilirsiniz. Sonuçları tek tek ya da tek ZIP olarak indirirsiniz; tek bir PDF'te toplamak için [PDF birleştirme aracını](/pdf-birlestirme/) kullanın.
+Evet. Birden çok XML dosyasını aynı anda seçebilir ya da hepsini içeren ZIP'i bırakabilirsiniz. Sonuçları tek tek ya da tek ZIP olarak indirirsiniz; tek bir PDF'te toplamak için [PDF birleştirme aracını](/pdf-birlestirme/) kullanın. Adımlar [toplu e-Fatura XML'i PDF'e çevirme](/rehber/toplu-e-fatura-xml-pdf/) rehberinde.
 
 ### e-Arşiv faturam e-postama gelmedi, ne yapmalıyım?
 Önce gereksiz (spam) klasörünü ve alışverişte verdiğiniz e-posta adresini kontrol edin. Yine bulamazsanız faturayı düzenleyen firmadan yeniden göndermesini isteyin; faturayı yalnızca o firma yeniden iletebilir.

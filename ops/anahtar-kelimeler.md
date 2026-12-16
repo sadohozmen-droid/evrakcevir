@@ -31,7 +31,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | kimlik fotokopisi nasıl çekilir / yazdırılır, telefonla kimlik fotokopisi, yazıcıda kimlik kopyalama | /rehber/kimlik-fotokopisi-nasil-cekilir/ | yayında |
 | udf dosyası telefonda açma (android, iphone) | /rehber/udf-dosyasi-telefonda-acma/ | yayında |
 | e-smm xml açma, serbest meslek makbuzu xml pdf | rehber (önce araç testi) | planlı |
-| toplu e-fatura xml pdf, e-arşiv zip pdf'e çevirme | rehber | planlı |
+| toplu e-fatura xml pdf, e-arşiv zip pdf'e çevirme, e-faturaları tek pdf yapma, toplu fatura yazdırma | /rehber/toplu-e-fatura-xml-pdf/ | yayında |
 | p7s dosyası nasıl açılır, smime.p7s nedir, p7m açma | /rehber/p7s-dosyasi-nasil-acilir/ | yayında |
 | uyap doküman editörü nedir, nasıl kurulur, javaw hatası | /rehber/uyap-dokuman-editoru-nedir/ | yayında |
 | şikâyet dilekçesi örneği, savcılığa şikâyet dilekçesi, şikâyet dilekçesi nasıl yazılır | /rehber/sikayet-dilekcesi-ornegi/ | yayında |

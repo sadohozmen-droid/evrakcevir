@@ -32,10 +32,10 @@ TOOL_TEXT = {
    gets=["Paragrafları ayrılmış, düzenlenebilir bir .udf dosyası"],
    faq_override={}),
  "efatura": dict(
-   title="e-Fatura XML PDF Çevirme – e-Arşiv XML'i PDF'e Dönüştürün",
-   desc="GİB e-Fatura, e-Arşiv ve e-İrsaliye XML dosyalarını PDF'e çevirin. Faturanın kendi tasarımı kullanılır, ZIP ile toplu dönüşüm yapılır. Ücretsiz, veri yüklenmez.",
+   title="e-Fatura XML PDF Çevirme – Toplu, ZIP ile, Ücretsiz",
+   desc="e-Fatura, e-Arşiv ve e-İrsaliye XML dosyalarını tek tek ya da ZIP ile toplu olarak okunur PDF'e çevirin. Program gerekmez, ücretsiz; fatura sunucuya yüklenmez.",
    who="Gelen faturaları arşivleyen işletmeler, muhasebe büroları ve e-postayla XML fatura alan bireyler.",
-   how="e-Fatura XML'inin içinde faturanın görünümünü belirleyen bir tasarım (XSLT) dosyası gömülüdür. Araç bu tasarımı bulup uygular ve sonucu A4 sayfalara yerleştirir. Tasarım yoksa satıcı, alıcı, kalemler, KDV ve toplamları gösteren sade bir şablon kullanır.",
+   how="e-Fatura XML'inin içinde faturanın görünümünü belirleyen bir tasarım (XSLT) dosyası gömülüdür. Tarayıcınız XSLT'yi destekliyorsa araç bu tasarımı uygular ve sonucu A4 sayfalara yerleştirir. Tasarım yoksa ya da tarayıcı desteklemiyorsa (güncel Chrome gibi) satıcı, alıcı, kalemler, KDV ve toplamları gösteren sade bir şablon kullanır.",
    gets=["Her fatura için yazdırılabilir bir PDF", "Çok sayıda fatura için tek ZIP dosyası"],
    faq_override={}),
  "efatura-excel": dict(
