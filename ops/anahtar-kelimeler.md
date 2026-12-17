@@ -48,3 +48,4 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | indirilecek kdv listesi excel, e-fatura xml'den kdv listesi | /e-fatura-xml-excel-aktarma/ (SSS; liste biçimi yalnız gib.gov.tr / İVD duyurusundan doğrulanarak; araç fikri 13) | planlı |
 | e-defter berat dosyası görüntüleme, e-defter xml açma | yeni sayfa ancak araç fikri 14 yapılırsa; yapılmazsa açılmaz | planlı |
 | eyp görüntüleyici, eyp üst yazı ve ekleri indirme, şifreli eyp açılmıyor | /eyp-dosyasi-acma/ (başlık/SSS) | yayında |
+| sade istifa dilekçesi, kısa istifa dilekçesi | /istifa-dilekcesi/ (SSS; kısa metin örneği) | planlı |
