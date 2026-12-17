@@ -3,7 +3,7 @@ title: e-İmza Doğrulama: e-İmzalı Belge Geçerli mi, Nasıl Bakılır?
 h1: e-İmzalı belge nasıl doğrulanır?
 description: e-İmzalı .imz, EYP ve PDF belgenin imzası geçerli mi? Doğrulamanın neye baktığı, hangi programla yapıldığı ve barkodlu e-Devlet belgesinden farkı burada.
 date: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-17
 tools: imz, eyp
 ---
 e-İmzalı bir belgenin imzası, imzalı dosyanın aslı bir **e-imza programına** açtırılarak doğrulanır. Program, belgenin imzadan sonra değişip değişmediğine, imzalayanın sertifikasının geçerli olup olmadığına ve sertifikanın iptal edilip edilmediğine bakar; sonuç "geçerli", "geçersiz" ya da "eksik" çıkar. Belgeyi yalnızca okumak için programa gerek yoktur; imzanın geçerliliğini anlamak için ise gerekir.
@@ -45,7 +45,7 @@ Dosya türüne göre yol şöyledir:
 
 | Elinizdeki dosya | İmza biçimi | Doğrulama yolu |
 |---|---|---|
-| `.imz`, `.p7s`, `.p7m` | CAdES (CMS) | CAdES destekleyen e-imza programı |
+| `.imz`, [`.p7s`, `.p7m`](/rehber/p7s-dosyasi-nasil-acilir/) | CAdES (CMS) | CAdES destekleyen e-imza programı |
 | `.eyp` (KEP ile gelen resmî yazı) | E-Yazışma paketi | E-Yazışma paketini tanıyan program ya da yazıyı gönderen kurum |
 | İmzalı `.pdf` | PAdES | PDF imzalarını gösterebilen bir PDF okuyucu ya da e-imza programı |
 | e-Devlet'ten alınan barkodlu belge | Barkod/karekod | turkiye.gov.tr Belge Doğrulama |

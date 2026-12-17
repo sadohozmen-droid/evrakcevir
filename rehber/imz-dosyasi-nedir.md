@@ -3,7 +3,7 @@ title: İMZ Dosyası Nedir? e-İmzalı .imz Belge Nasıl Açılır
 h1: .imz dosyası nedir, e-imzalı belge nasıl açılır?
 description: .imz dosyası, asıl belgeyi ve elektronik imzayı birlikte taşıyan bir zarftır. İçindeki PDF ya da Word belgeyi programsız çıkarmanın kolay yolu bu rehberde.
 date: 2026-11-18
-updated: 2026-12-14
+updated: 2026-12-17
 tools: imz, eyp, udf-pdf
 ---
 .imz dosyası, elektronik imzayla imzalanmış bir belgenin, imzayla birlikte tek dosyada saklanmış hâlidir: asıl belge (PDF, Word, UDF ya da XML) imza bilgisinin içine paketlenir. Bilgisayarınız bu uzantıyı tanımadığı için dosya çift tıklayınca açılmaz. İçindeki belgeyi okumanın en kolay yolu, dosyayı [İMZ dosyası açma aracına](/imz-dosyasi-acma/) bırakıp çıkan belgeyi indirmektir.
@@ -77,7 +77,7 @@ Hayır, yalnızca okumak için e-imza kartı ya da kart okuyucu gerekmez. Kart, 
 Evet, açılır. Telefonun tarayıcısında İMZ açma aracını açıp dosyayı "Dosyalar" uygulamasından seçmeniz yeterlidir; çıkan PDF'i telefonun PDF görüntüleyicisinde okuyabilirsiniz.
 
 ### .imz ile .p7s arasında fark var mı?
-İkisi de aynı türden (CMS/CAdES) imza dosyasıdır; fark çoğunlukla imzalayan programın verdiği uzantıdır. Bazı .p7s dosyaları ise belgeyi içermeyen ayrık imzadır.
+İkisi de aynı türden (CMS/CAdES) imza dosyasıdır; fark çoğunlukla imzalayan programın verdiği uzantıdır. Bazı .p7s dosyaları ise belgeyi içermeyen ayrık imzadır; ayrıntılar [.p7s dosyası nasıl açılır?](/rehber/p7s-dosyasi-nasil-acilir/) rehberinde.
 
 ### Çıkan PDF'i resmî belge olarak kullanabilir miyim?
 Tek başına hayır. Elektronik imza .imz dosyasının içinde anlam taşır; çıkardığınız PDF bir okuma kopyasıdır. Resmî bir yere sunacaksanız aslını saklayın ve karşı tarafa hangi biçimi kabul ettiğini sorun.

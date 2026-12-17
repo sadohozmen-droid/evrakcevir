@@ -3,7 +3,7 @@ title: P7S Dosyası Nasıl Açılır? smime.p7s ve .p7m Rehberi
 h1: .p7s dosyası nasıl açılır?
 description: .p7s bir elektronik imza dosyasıdır. e-postadaki smime.p7s ekini açmanıza gerek yoktur; belge içeren .p7s ve .p7m dosyalarını ise programsız açabilirsiniz.
 date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-17
 tools: imz, eyp
 ---
 .p7s dosyası, bir belgeye ya da e-postaya atılmış elektronik imzayı taşıyan dosyadır. e-postanın ekinde gördüğünüz **smime.p7s** yalnızca imzadır; iletinin metni zaten e-postanın kendisidir, bu eki açmanız gerekmez. Size belge olarak gelen bir .p7s ya da .p7m dosyasının içindeki PDF veya Word belgeyi ise [İMZ dosyası açma aracına](/imz-dosyasi-acma/) bırakarak program kurmadan çıkarabilirsiniz.
@@ -59,7 +59,7 @@ En sık nedenler şunlardır:
 
 ## İmzanın geçerli olup olmadığı nasıl anlaşılır?
 
-İmzanın geçerliliğini (sertifikanın geçerli olması, belgenin imzadan sonra değişmemesi) anlamak için bir **e-imza programı** ya da imzayı doğrulayabilen bir e-posta programı gerekir. Türkiye'de güvenli elektronik imza, 5070 sayılı Elektronik İmza Kanunu'na göre elle atılan imzayla aynı hukuki sonucu doğurur; bu konuda ayrıntılar [.imz dosyası nedir?](/rehber/imz-dosyasi-nedir/) rehberinde.
+İmzanın geçerliliğini (sertifikanın geçerli olması, belgenin imzadan sonra değişmemesi) anlamak için bir **e-imza programı** ya da imzayı doğrulayabilen bir e-posta programı gerekir; programın neye baktığı [e-imzalı belge nasıl doğrulanır?](/rehber/e-imza-dogrulama/) rehberinde anlatılıyor. Türkiye'de güvenli elektronik imza, 5070 sayılı Elektronik İmza Kanunu'na göre elle atılan imzayla aynı hukuki sonucu doğurur; bu konuda ayrıntılar [.imz dosyası nedir?](/rehber/imz-dosyasi-nedir/) rehberinde.
 
 Evrakçevir'in İMZ aracı imzalayanın adını ve imza zamanını **gösterir**, ama imzanın geçerliliğini **doğrulamaz**. Çıkardığınız belge okumanız için bir kopyadır; resmî bir işlemde kullanacaksanız .p7s ya da .p7m dosyasının aslını saklayın.
 
