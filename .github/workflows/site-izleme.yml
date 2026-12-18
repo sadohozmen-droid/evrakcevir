@@ -1,0 +1,39 @@
+name: Site izleme
+on:
+  schedule:
+    - cron: "0 5 * * *"   # her gün 08:00 (Türkiye)
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: site-izleme
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Siteleri ve bitiş tarihlerini kontrol et
+        id: kontrol
+        continue-on-error: true
+        run: python3 ops/izleme/izleme.py
+      - name: Sorun varsa issue aç veya güncelle
+        if: steps.kontrol.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          no=$(gh issue list --state open --label site-izleme --json number --jq '.[0].number')
+          if [ -n "$no" ]; then
+            gh issue comment "$no" --body-file sorunlar.md
+          else
+            gh label create site-izleme --color d73a4a --force
+            gh issue create --title "Site izleme uyarısı" --label site-izleme --assignee sadohozmen-droid --body-file sorunlar.md
+          fi
+      - name: Sorun kalmadıysa açık uyarıyı kapat
+        if: steps.kontrol.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for no in $(gh issue list --state open --label site-izleme --json number --jq '.[].number'); do
+            gh issue close "$no" --comment "Bugünkü kontrolde sorun yok, kapatıldı."
+          done
