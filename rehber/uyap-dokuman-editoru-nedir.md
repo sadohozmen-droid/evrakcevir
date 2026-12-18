@@ -3,7 +3,7 @@ title: UYAP Doküman Editörü Nedir, Nasıl Kurulur? (Hatalar)
 h1: UYAP Doküman Editörü nedir, nasıl kurulur?
 description: UYAP Doküman Editörü UDF belgelerini açan ve hazırlayan resmî programdır. Nereden indirilir, Windows'a nasıl kurulur, javaw ve açılmama hatası nasıl çözülür?
 date: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-18
 tools: udf-pdf, udf-word, word-udf
 ---
 UYAP Doküman Editörü, Adalet Bakanlığı'nın UYAP için hazırladığı ve UDF uzantılı belgeleri açan, oluşturan ve yazdıran ücretsiz programdır. Programı UYAP Vatandaş Portalı'ndaki "Programlar" bölümünden indirip bilgisayarınıza kurarsınız. Belgeyi yalnızca okumak istiyorsanız kurulum şart değildir; UDF dosyasını tarayıcıda PDF'e çevirmeniz yeterlidir.
@@ -63,7 +63,9 @@ Mac'te ayar dosyaları ev klasörünüzdeki gizli `.uki` klasöründedir. Finder
 
 ## Telefonda UDF dosyası nasıl açılır?
 
-Telefonda en kısa yol, dosyayı tarayıcıda PDF'e çevirmektir. [UDF → PDF aracını](/udf-pdf-cevirme/) telefonunuzun tarayıcısında açın, UDF dosyasını "Dosyalar" uygulamasından seçin ve oluşan PDF'i açın. Dönüşüm telefonunuzda yapılır, dosya internete yüklenmez. Diğer yollar için [UDF dosyası nasıl açılır](/rehber/udf-dosyasi-nasil-acilir/) rehberine bakabilirsiniz.
+Telefonda en kısa yol, dosyayı tarayıcıda PDF'e çevirmektir. [UDF → PDF aracını](/udf-pdf-cevirme/) telefonunuzun tarayıcısında açın, UDF dosyasını "Dosyalar" uygulamasından seçin ve oluşan PDF'i açın. Dönüşüm telefonunuzda yapılır, dosya internete yüklenmez.
+
+Adalet Bakanlığı'nın Android ve iPhone için ücretsiz "Uyap Doküman Editör" uygulaması da vardır. Mağaza tanıtımlarına göre UDF belgelerini görüntüler, belge içinde arama yapar ve PDF olarak dışa aktarır; düzenleme özelliği sayılmaz. Adımlar için [UDF dosyası telefonda nasıl açılır](/rehber/udf-dosyasi-telefonda-acma/) rehberine bakabilirsiniz.
 
 ## Doküman Editörü olmadan UDF hazırlanabilir mi?
 

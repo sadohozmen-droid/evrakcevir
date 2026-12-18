@@ -29,7 +29,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | uyap'a dilekçe nasıl gönderilir, uyap vatandaş dilekçe gönderme, uyap'a pdf dilekçe | /rehber/uyap-dilekce-gonderme/ | yayında |
 | pdf'i e-devlet / başvuru için küçültme, başvuru pdf boyut sınırı, pdf kb sınırına küçültme | /rehber/basvuru-icin-pdf-kucultme/ | yayında |
 | kimlik fotokopisi nasıl çekilir / yazdırılır, telefonla kimlik fotokopisi, yazıcıda kimlik kopyalama | /rehber/kimlik-fotokopisi-nasil-cekilir/ | yayında |
-| udf dosyası telefonda açma (android, iphone) | /rehber/udf-dosyasi-telefonda-acma/ | yayında |
+| udf dosyası telefonda açma (android, iphone), uyap doküman editör telefon uygulaması | /rehber/udf-dosyasi-telefonda-acma/ | yayında |
 | e-smm xml açma, serbest meslek makbuzu xml pdf | rehber (önce araç testi) | planlı |
 | toplu e-fatura xml pdf, e-arşiv zip pdf'e çevirme, e-faturaları tek pdf yapma, toplu fatura yazdırma | /rehber/toplu-e-fatura-xml-pdf/ | yayında |
 | p7s dosyası nasıl açılır, smime.p7s nedir, p7m açma | /rehber/p7s-dosyasi-nasil-acilir/ | yayında |
@@ -49,3 +49,4 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | e-defter berat dosyası görüntüleme, e-defter xml açma | yeni sayfa ancak araç fikri 14 yapılırsa; yapılmazsa açılmaz | planlı |
 | eyp görüntüleyici, eyp üst yazı ve ekleri indirme, şifreli eyp açılmıyor | /eyp-dosyasi-acma/ (başlık/SSS) | yayında |
 | sade istifa dilekçesi, kısa istifa dilekçesi | /istifa-dilekcesi/ (SSS; kısa metin örneği) | planlı |
+| uyap web udf görüntüleyici, uyap editör web (Haziran 2026'da duyurulduğu yalnız tamindir.com'da görüldü) | /rehber/udf-dosyasi-nasil-acilir/ (bölüm; yalnız uyap.gov.tr / adalet.gov.tr duyurusundan doğrulanırsa) | planlı |
