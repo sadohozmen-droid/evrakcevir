@@ -3,7 +3,7 @@ title: e-Arşiv Fatura PDF İndirme: XML ve ZIP'i PDF Yapma
 h1: e-Arşiv fatura PDF olarak nasıl indirilir?
 description: e-Arşiv faturanın PDF'ini e-postadan, alışveriş sitesinden ya da satıcıdan alma yolları; elinizde XML veya ZIP varsa programsız PDF'e çevirme adımları.
 date: 2026-12-07
-updated: 2026-12-16
+updated: 2026-12-18
 tools: efatura, efatura-excel, birlestir
 ---
 e-Arşiv faturanın PDF'ini, faturanın size ulaştığı yerden indirirsiniz: e-postadaki ekten ya da bağlantıdan, alışveriş yaptığınız sitenin sipariş sayfasından ya da doğrudan satıcıdan. Elinize PDF yerine XML ya da ZIP dosyası geçtiyse onu [e-Fatura XML → PDF aracıyla](/e-fatura-xml-pdf-cevirme/) programsız PDF'e çevirebilirsiniz. Aşağıda her durumu adım adım anlatıyoruz.
@@ -40,13 +40,15 @@ Tarayıcınız XSLT'yi destekliyorsa araç, XML'in içine gömülü fatura tasar
 
 ## Adıma düzenlenen e-Arşiv faturaları nereden görebilirim?
 
-Gelir İdaresi Başkanlığı'nın (GİB) İnteraktif Vergi Dairesi kullanıcı kılavuzunda, "Bilgilerim" başlığı altında "E-Arşiv Faturalarım" adlı bir bölüm anlatılır. Kılavuza göre bu bölüm, adınıza düzenlenen e-Arşiv faturaların listelendiği alandır:
+Dijital Vergi Dairesi'nde (dijital.gib.gov.tr) görebilirsiniz. 4 Aralık 2026 tarihli duyuruya göre uygulamaya "e-Belge Bilgilerim" hizmeti eklendi: giriş yaptıktan sonra bu menüden e-Arşiv faturalar ve e-Serbest Meslek Makbuzları görüntülenebiliyor. Duyuruda PDF indirme seçeneğinden ya da tarih sınırından söz edilmiyor. Avukat, mali müşavir gibi serbest çalışanlardan gelen makbuzlar için [e-SMM nasıl görüntülenir](/rehber/e-smm-xml-dosyasi-nasil-acilir/) rehberine bakın.
+
+Gelir İdaresi Başkanlığı'nın (GİB) daha önce yayımladığı İnteraktif Vergi Dairesi kullanıcı kılavuzunda da "Bilgilerim" başlığı altında "E-Arşiv Faturalarım" adlı bir bölüm anlatılır. Kılavuza göre bu bölüm, adınıza düzenlenen e-Arşiv faturaların listelendiği alandır:
 
 - Başlangıç ve bitiş tarihi seçerek sorgulama yaparsınız; seçilen aralık bir aydan uzun olmamalıdır.
 - Listede düzenleyenin vergi kimlik numarası, fatura numarası, düzenleme tarihi ve saati, ödenecek tutar, vergiler toplamı, para birimi, tesisat numarası ve gönderim şekli görünür.
 - Düzenleyenin vergi kimlik numarasına tıklayınca firmanın unvanını görebilirsiniz.
 
-Kılavuzda bu listeden faturanın PDF'ini indirme seçeneği anlatılmıyor. Yani bu ekran, size hangi firmanın ne zaman fatura düzenlediğini görmenize yarar; faturanın kendisini almak için o firmaya başvurmanız gerekir. Ekran adları ve menüler zamanla değişebileceği için güncel hâlini İnteraktif Vergi Dairesi'nde kontrol edin.
+Kılavuzda bu listeden faturanın PDF'ini indirme seçeneği anlatılmıyor. Yani kılavuzdaki ekran, size hangi firmanın ne zaman fatura düzenlediğini görmenize yarar; faturanın kendisini almak için o firmaya başvurmanız gerekir. Ekran adları ve menüler zamanla değişebileceği için güncel hâlini Dijital Vergi Dairesi'nde kontrol edin.
 
 ## Faturayı ben düzenlediysem PDF'ini nasıl alırım?
 
@@ -70,7 +72,7 @@ Faturayı hangi programla ya da portalla düzenlediyseniz, PDF'i de onun düzenl
 Faturanın geldiği e-postanın ekinden, fatura bağlantısından ya da alışveriş sitesindeki sipariş ayrıntılarından indirilir. Elinizde yalnızca XML ya da ZIP varsa [e-Fatura XML → PDF aracıyla](/e-fatura-xml-pdf-cevirme/) programsız PDF'e çevirebilirsiniz.
 
 ### GİB'den e-Arşiv faturamın PDF'ini indirebilir miyim?
-GİB'in İnteraktif Vergi Dairesi kılavuzunda anlatılan "E-Arşiv Faturalarım" ekranı, adınıza düzenlenen faturaları listeler; kılavuzda PDF indirme seçeneği anlatılmaz. Faturanın kendisini düzenleyen firmadan istemeniz gerekir.
+Faturalarınızı Dijital Vergi Dairesi'ndeki "e-Belge Bilgilerim" menüsünden görüntüleyebilirsiniz, ancak duyuruda PDF indirme seçeneği belirtilmiyor. Ekranda indirme seçeneği yoksa faturanın PDF'ini düzenleyen firmadan isteyin.
 
 ### e-Arşiv fatura XML dosyası nasıl açılır?
 XML dosyasını [e-Fatura XML → PDF aracına](/e-fatura-xml-pdf-cevirme/) bırakıp PDF'e çevirerek açabilirsiniz. Çift tıkladığınızda kod görünmesi dosyanın bozuk olduğu anlamına gelmez; tarayıcı faturanın tasarımını uygulamadığı için ham veriyi gösterir.

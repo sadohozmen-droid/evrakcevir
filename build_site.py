@@ -170,6 +170,7 @@ TOOLS = [
             ("PDF neden faturanın kendi tasarımıyla çıkmadı?", "Güncel Chrome (158 ve sonrası) gibi XSLT desteği olmayan tarayıcılarda faturanın gömülü tasarımı uygulanamaz, araç sade şablon kullanır. Satıcı, alıcı, kalemler, KDV ve toplamlar şablonda yer alır; logo ve karekod yer almaz. Özgün tasarımlı PDF gerekiyorsa faturayı düzenleyen firmadan isteyin."),
             ("PDF'e çevrilen fatura XML'in yerine geçer mi?", "Hayır. Faturanın asıl kaydı XML dosyasıdır; PDF okumak, yazdırmak ve paylaşmak içindir. XML dosyasını silmeyin."),
             ("e-İrsaliye XML'i de çevrilir mi?", "Evet. e-İrsaliye (DespatchAdvice) belgeleri de desteklenir."),
+            ("e-SMM (serbest meslek makbuzu) XML'i de açılır mı?", "Makbuz e-Fatura ile aynı yapıda (UBL) hazırlandıysa açılır; farklı yapıdaysa araç uyarı verir. Adımlar ve Dijital Vergi Dairesi'nde makbuz bulma [e-SMM nasıl görüntülenir](/rehber/e-smm-xml-dosyasi-nasil-acilir/) rehberinde."),
             ("Birden fazla faturayı aynı anda çevirebilir miyim?", "Evet. Birden fazla XML seçebilir ya da faturaları içeren ZIP dosyasını bırakabilirsiniz. Sonuçları tek ZIP olarak indirebilirsiniz. Hepsini tek PDF'te toplama ve yazdırma adımları [toplu e-Fatura XML'i PDF'e çevirme](/rehber/toplu-e-fatura-xml-pdf/) rehberinde."),
             ("Fatura bilgilerim bir yere gönderiliyor mu?", "Hayır. Dönüşüm tarayıcınızda yapılır, fatura verileri hiçbir sunucuya gönderilmez.")]),
   dict(id="kimlik", slug="kimlik-on-arka-tek-sayfa", tag="Fotokopi", card="Kimlik ön-arka", fmt=(".jpg", ".pdf"),

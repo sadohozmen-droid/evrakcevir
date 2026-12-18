@@ -43,3 +43,6 @@ Rakip analizinden (21 Kasım 2026, `raporlar/rakip-2026-11-21.md`). Geliştirme 
 
 ### 16 Aralık 2026 eklemesi (öncelikli düzeltme, sahibin kararı)
 16. **e-Fatura aracında XSLT desteğini geri getirme**: Chrome 158 (17 Kasım 2026) `XSLTProcessor`'ı kaldırdı (developer.chrome.com/docs/web-platform/deprecating-xslt); araç Chrome'da artık faturanın kendi tasarımını uygulayamıyor, sade şablona düşüyor (Chrome 158 ile denendi). Metinler buna göre düzeltildi. Çözüm adayı: `xslt-polyfill` (npm, BSD-3-Clause, WASM), yalnız /e-fatura-xml-pdf-cevirme/ sayfasında ve yalnız tarayıcı desteği yoksa yüklenerek. Gerçek faturalarla ve `test_v2.py` ile denenmeli.
+
+### 18 Aralık 2026 eklemesi (4. fikrin testi, sahibin kararı)
+17. **e-Fatura aracında e-SMM düzeltmeleri**: örnek dosyalarla denendi (Chrome 158). UBL `Invoice` köklü e-SMM açılıyor ama başlık "e-Fatura", taraflar "Satıcı/Alıcı" yazıyor; `CreditNote` köklü dosyada PDF'te satırlar boş (`plainInvoiceHtml` `CreditNoteLine`/`CreditedQuantity` okumuyor, Excel aracı okuyor); `eArsivVeri` kökü reddediliyor. Excel'de "Toplam Vergi" stopajı da topluyor. Küçük JS değişikliği; mümkünse gerçek bir e-SMM ile ve `test_v2.py` ile.

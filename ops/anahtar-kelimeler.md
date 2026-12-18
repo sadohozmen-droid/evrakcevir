@@ -30,7 +30,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | pdf'i e-devlet / başvuru için küçültme, başvuru pdf boyut sınırı, pdf kb sınırına küçültme | /rehber/basvuru-icin-pdf-kucultme/ | yayında |
 | kimlik fotokopisi nasıl çekilir / yazdırılır, telefonla kimlik fotokopisi, yazıcıda kimlik kopyalama | /rehber/kimlik-fotokopisi-nasil-cekilir/ | yayında |
 | udf dosyası telefonda açma (android, iphone), uyap doküman editör telefon uygulaması | /rehber/udf-dosyasi-telefonda-acma/ | yayında |
-| e-smm xml açma, serbest meslek makbuzu xml pdf | rehber (önce araç testi) | planlı |
+| e-smm xml açma, serbest meslek makbuzu xml pdf, e-smm görüntüleme, adıma düzenlenen e-smm | /rehber/e-smm-xml-dosyasi-nasil-acilir/ | yayında |
 | toplu e-fatura xml pdf, e-arşiv zip pdf'e çevirme, e-faturaları tek pdf yapma, toplu fatura yazdırma | /rehber/toplu-e-fatura-xml-pdf/ | yayında |
 | p7s dosyası nasıl açılır, smime.p7s nedir, p7m açma | /rehber/p7s-dosyasi-nasil-acilir/ | yayında |
 | uyap doküman editörü nedir, nasıl kurulur, javaw hatası | /rehber/uyap-dokuman-editoru-nedir/ | yayında |
