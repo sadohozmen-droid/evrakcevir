@@ -1,7 +1,7 @@
 name: Site izleme
 on:
   schedule:
-    - cron: "0 5 * * *"   # her gün 08:00 (Türkiye)
+    - cron: "23 4 * * *"  # her gün 07:23 (Türkiye); saat başı GitHub sık atlıyor
   workflow_dispatch:
 permissions:
   contents: read
