@@ -129,3 +129,115 @@ HOME_FAQ = [
   ("Dosyalarım bir sunucuya yükleniyor mu?", "Hayır. Tüm dönüşümler tarayıcınızın içinde yapılır ve dosyanız internete gönderilmez. Sayfa açıldıktan birkaç saniye sonra internet bağlantınızı kesip deneyerek bunu kendiniz doğrulayabilirsiniz."),
   ("Ücretli mi, üyelik gerekiyor mu?", "Hayır. Tüm araçlar ücretsizdir; üyelik, e-posta adresi ya da kişisel bilgi istenmez."),
 ]
+
+# Araç sayfalarına özgü ayrıntı bölümleri ("Nasıl çalışır?"ın ardından gösterilir).
+# Her bölüm: (h2, [blok, ...]); blok = paragraf metni (köşeli parantezli [metin](/yol/) bağlantı olabilir),
+# ("ul", [madde, ...]) ya da ("table", [başlıklar], [[hücreler], ...]).
+# Yalnızca aracın kodda gerçekten yaptığını yazın.
+TOOL_DETAIL = {
+ "udf-pdf": [
+  ("UDF'den PDF'e neler aktarılır?", [
+    "Araç, UDF dosyasının içindeki content.xml'den metni ve biçim bilgisini okur. Aşağıdaki tablo hangi öğenin PDF'e nasıl geçtiğini gösterir:",
+    ("table", ["Belgedeki öğe", "PDF'te"], [
+      ["Metin, paragraflar, sekmeler", "Aktarılır"],
+      ["Hizalama (sola, ortaya, sağa, iki yana), girinti, satır ve paragraf aralığı", "Aktarılır"],
+      ["Kalın, italik, altı çizili yazı ve yazı rengi", "Aktarılır"],
+      ["Yazı tipi", "Benzeriyle basılır: Times New Roman gibi tırnaklı yazılar tırnaklı, Arial gibi tırnaksız yazılar tırnaksız bir yazı tipiyle. Türkçe karakterler doğru çıkar."],
+      ["Numaralı ve madde işaretli listeler", "Aktarılır, numaralar metne yazılır"],
+      ["Tablolar ve birleştirilmiş hücreler", "Aktarılır, kenarlıklarıyla"],
+      ["Gömülü görseller (PNG, JPG)", "Aktarılır"],
+      ["Sayfa yönü, kenar boşlukları, sayfa sonları", "Aktarılır; sayfa boyutu A4"],
+      ["Üst bilgi ve alt bilgi", "Aktarılmaz"],
+      ["Elektronik imza", "Aktarılmaz; PDF imzasız bir okuma kopyasıdır"],
+    ]),
+  ]),
+  ("ZIP dosyasını ve birden çok UDF'yi tek seferde çevirme", [
+    "UDF dosyası yapı olarak sıkıştırılmış bir paket olduğu için bazı tarayıcılar ve e-posta programları onu .zip uzantısıyla kaydedebilir. Dosyanın adını düzeltmenize gerek yok: .zip dosyasını doğrudan kutuya bırakın. Araç, ZIP'in kendisi bir UDF ise onu çevirir; içinde .udf dosyaları varsa (alt klasörlerdekiler dahil) hepsini tek tek PDF'e çevirir.",
+    "Birden fazla dosya çevirdiğinizde her PDF'i ayrı ayrı ya da \"Hepsini ZIP olarak indir\" düğmesiyle tek seferde indirebilirsiniz. PDF'leri tek bir dosyada toplamak için ardından [PDF birleştirme](/pdf-birlestirme/) aracını kullanın.",
+  ]),
+  ("Sık karşılaşılan hatalar ve çözümü", [
+    ("ul", [
+      "**\"Geçerli bir UDF dosyası değil\"**: Dosya eksik inmiş ya da UDF değil. Belgeyi UYAP'tan yeniden indirip tekrar deneyin.",
+      "**\"UDF arşivinde content.xml bulunamadı\"**: Seçtiğiniz paket bir UDF değil. Dosya adı .imz ile bitiyorsa (örneğin karar.udf.imz) önce [İMZ dosyası açma](/imz-dosyasi-acma/) aracıyla içindeki UDF'yi çıkarın, sonra buraya bırakın.",
+      "**\"ZIP içinde .udf dosyası bulunamadı\"**: ZIP'te yalnızca PDF ya da başka türde belgeler var. Bu dosyaları açmak için çevirmeye gerek yoktur.",
+      "**PDF'te yazı tipi aslından farklı görünüyor**: Araç, belgedeki yazı tipinin benzerini kullanır. Metin ve satır düzeni aynı kalır, harflerin görünüşü biraz değişebilir.",
+      "Dosya çift tıklayınca neden açılmıyor, editör neden hata veriyor gibi sorular için [UDF dosyası açılmıyor](/rehber/udf-dosyasi-acilmiyor/) rehberine bakın.",
+    ]),
+  ]),
+ ],
+ "udf-word": [
+  ("Word'e neler aktarılır?", [
+    ("table", ["Belgedeki öğe", "Word'de"], [
+      ["Metin ve paragraflar", "Düzenlenebilir Word paragrafları olarak"],
+      ["Hizalama, girinti, satır ve paragraf aralığı", "Aktarılır"],
+      ["Yazı tipi adı ve boyutu, kalın, italik, altı çizili yazı, yazı rengi", "Aktarılır"],
+      ["Numaralı ve madde işaretli listeler", "Numara ya da madde işareti metne yazılır"],
+      ["Tablolar ve birleştirilmiş hücreler", "Word tablosu olarak"],
+      ["Sayfa yönü ve kenar boşlukları", "Aktarılır; sayfa boyutu A4"],
+      ["Gömülü görseller", "Aktarılmaz; sonuçta kaç görselin atlandığı yazılır"],
+      ["Üst bilgi, alt bilgi ve elektronik imza", "Aktarılmaz"],
+    ]),
+    "Görselli bir belgenin tam görünümünü korumak istiyorsanız [UDF'yi PDF'e çevirin](/udf-pdf-cevirme/); metni düzenlemek için Word çıktısını kullanın.",
+  ]),
+  ("Word çıktısıyla neler yapabilirsiniz?", [
+    ("ul", [
+      "Karar ya da bilirkişi raporundan alıntıyı kopyalayıp yeni dilekçenize yapıştırmak.",
+      "Eski bir dilekçeyi taslak olarak kullanıp yeni dosyada düzenlemek; bitince [Word'ü yeniden UDF'ye çevirmek](/word-udf-cevirme/).",
+      "Belgeyi Google Dokümanlar ya da LibreOffice'te açmak, Word'ün \"Karşılaştır\" özelliğiyle iki sürüm arasındaki farkı görmek.",
+    ]),
+    "UYAP'tan birden çok UDF'yi ZIP içinde aldıysanız ya da dosya .zip uzantısıyla indiyse ZIP'i doğrudan bırakabilirsiniz; içindeki tüm .udf dosyaları ayrı ayrı Word'e çevrilir.",
+  ]),
+ ],
+ "word-udf": [
+  ("Word'den UDF'ye neler aktarılır?", [
+    ("table", ["Word'deki öğe", "UDF'de"], [
+      ["Paragraflar, hizalama, girintiler, satır ve paragraf aralığı", "Aktarılır"],
+      ["Yazı tipi adı ve boyutu, kalın, italik, altı çizili yazı, yazı rengi", "Aktarılır"],
+      ["Paragraf ve karakter stilleri (Başlık 1, Normal vb.)", "Stilin biçimi paragrafa uygulanarak aktarılır"],
+      ["Numaralı ve madde işaretli listeler", "Numaralar metne çevrilerek korunur"],
+      ["Tablolar", "Aktarılır"],
+      ["Sayfa yönü ve kenar boşlukları", "Aktarılır"],
+      ["Köprüler (bağlantılar)", "Bağlantı metni aktarılır"],
+      ["Görseller, şekiller ve metin kutuları", "Aktarılmaz; sonuçta kaç tanesinin atlandığı yazılır"],
+      ["Üst bilgi, alt bilgi, dipnotlar", "Aktarılmaz"],
+    ]),
+  ]),
+  ("UYAP'a göndermeden önce kısa kontrol listesi", [
+    ("ul", [
+      "Dosyayı .docx olarak kaydettiğinizden emin olun. Eski .doc dosyasını Word'de \"Farklı Kaydet → Word Belgesi (.docx)\" ile kaydedin.",
+      "Üst bilgide ya da alt bilgide yazan bir bilgi (dosya numarası, sayfa numarası) varsa onu metnin içine taşıyın, çünkü üst ve alt bilgi aktarılmaz.",
+      "Belgede imza görseli ya da logo varsa UDF'de yer almayacağını hesaba katın. Görsel gereken ekleri ayrı PDF olarak ekleyin.",
+      "Oluşan .udf dosyasını bir kez UYAP Doküman Editörü'nde açıp sayfa düzenine bakın.",
+      "Dilekçeyi portaldan gönderme adımları ve e-imza gereksinimi [UYAP'a dilekçe gönderme](/rehber/uyap-dilekce-gonderme/) rehberinde.",
+    ]),
+    "Dilekçeyi henüz yazmadıysanız [dilekçe yazma](/dilekce-yazma/) aracı makam, konu, metin ve imza düzenini kurar ve sonucu doğrudan UDF olarak indirmenizi sağlar.",
+  ]),
+ ],
+ "pdf-udf": [
+  ("PDF'te metin olup olmadığını nasıl anlarsınız?", [
+    "Bu araç PDF'in içindeki metin katmanını okur. PDF'i açıp bir kelimeyi fareyle seçebiliyor ya da Ctrl+F ile arayabiliyorsanız metin vardır ve dönüşüm çalışır. Seçilemiyorsa belge taranmış bir görüntüdür; araç bu durumda \"seçilebilir metin yok\" uyarısı verir. Taranmış belgeyi UDF'ye çevirmek için önce bir OCR programıyla metne dönüştürmeniz gerekir.",
+  ]),
+  ("PDF'ten UDF'ye neler aktarılır?", [
+    ("table", ["PDF'teki öğe", "UDF'de"], [
+      ["Metin", "Aktarılır; satırlar konumlarına göre paragraflara birleştirilir"],
+      ["Satır sonunda tireyle bölünmüş kelimeler", "Birleştirilir"],
+      ["Ortalanmış başlıklar", "Ortalanmış paragraf olarak"],
+      ["Numaralı maddeler (1., a), • ile başlayan satırlar)", "Her biri ayrı paragraf olarak"],
+      ["Kalın ve italik yazı, yazı boyutu", "Aktarılır"],
+      ["Yazı tipi", "Tırnaklı yazılar Times New Roman, tırnaksız yazılar Arial olarak"],
+      ["Sayfa yönü", "İlk sayfaya göre dikey ya da yatay"],
+      ["Tablolar", "Düz metin satırlarına dönüşür"],
+      ["Görseller, imzalar, kaşeler", "Aktarılmaz"],
+      ["Sayfa numaraları, üst ve alt bilgi metinleri", "Sıradan paragraf olarak gelir; gerekirse editörde silin"],
+    ]),
+    "Kenar boşlukları PDF'ten okunmaz; UDF'de sol ve sağda 2,5 cm, üstte ve altta 2 cm boşluk kullanılır.",
+  ]),
+  ("Ne zaman bu araç, ne zaman başka bir yol?", [
+    ("ul", [
+      "**Elinizde Word aslı varsa** [Word'ü UDF'ye çevirin](/word-udf-cevirme/). Tablolar ve paragraflar daha temiz aktarılır.",
+      "**Belge yalnızca okunacaksa** PDF'i UDF'ye çevirmeniz gerekmeyebilir. UYAP Vatandaş Portal'ın evrak gönderme hizmeti PDF'i de kabul edilen biçimler arasında sayıyor; ayrıntılar [UYAP'a dilekçe gönderme](/rehber/uyap-dilekce-gonderme/) rehberinde.",
+      "**PDF çok büyükse** ve portal dosyayı kabul etmiyorsa önce [PDF küçültme](/pdf-kucultme/) aracını deneyin.",
+    ]),
+  ]),
+ ],
+}
