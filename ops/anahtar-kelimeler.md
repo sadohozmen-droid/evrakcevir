@@ -50,3 +50,6 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | eyp görüntüleyici, eyp üst yazı ve ekleri indirme, şifreli eyp açılmıyor | /eyp-dosyasi-acma/ (başlık/SSS) | yayında |
 | sade istifa dilekçesi, kısa istifa dilekçesi | /istifa-dilekcesi/ (SSS; kısa metin örneği) | planlı |
 | uyap web udf görüntüleyici, uyap web editör, uyap editör web | /rehber/uyap-dokuman-editoru-nedir/ ve /rehber/udf-dosyasi-nasil-acilir/ (bölüm; resmî duyuru uyap.gov.tr/uyap-web-editor-yayinda ve udf.adalet.gov.tr arama sonucunda görüldü, içerikleri okunup giriş koşulu ve yerel dosya açma doğrulanmadan yazılmasın) | planlı |
+| e-fatura görüntülenmiyor, e-fatura xml'de yalnız kod görünüyor, chrome e-fatura açılmıyor (XSLT) | /rehber/e-fatura-xml-dosyasi-nasil-acilir/ (bölüm; Chrome 158 bilgisi developer.chrome.com'dan) | planlı |
+| eyp 1.3 2.0 2.1 farkı, eyp sürümleri, eyp açıldı ama ekler görünmüyor | /rehber/eyp-dosyasi-nedir/ (bölüm + SSS; sürüm tarihleri yalnız tccb.gov.tr/resmiyazisma/eyp/ sayfalarından doğrulanarak; rehberdeki Teknik Rehber yayımcısı bilgisi de aynı anda kontrol edilsin) | planlı |
+| online udf editörü, udf dosyası düzenleme, web udf editörü (üçüncü taraf) | yeni sayfa ancak araç fikri 5 yapılırsa; yapılmazsa /udf-word-cevirme/ (SSS: Word'de düzenleyip UDF'ye geri çevirme) | planlı |
