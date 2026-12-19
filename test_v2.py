@@ -40,6 +40,14 @@ async def main():
     # 8) çevrimdışı kanıtı: sayfa yüklendikten sonra internet kes
     await pg.goto(B+"/udf-word-cevirme/"); await pg.wait_for_timeout(1500); await ctx.set_offline(True)
     await pg.set_input_files("#f-udf-word","fx/karar.udf"); await pg.click("#b-udf-word"); print("çevrimdışı udf-word:", await wait_done("udf-word")); await ctx.set_offline(False)
+    # 9) UYAP ZIP'i (alt klasörde iki .udf) ve .zip uzantısıyla inmiş tek UDF
+    await pg.goto(B+"/udf-pdf-cevirme/"); await pg.set_input_files("#f-udf-pdf",["fx/uyap-evrak.zip","fx/karar.udf.zip"]); await pg.click("#b-udf-pdf"); print("zip udf-pdf:", await wait_done("udf-pdf"))
+    await pg.goto(B+"/udf-word-cevirme/"); await pg.set_input_files("#f-udf-word",["fx/uyap-evrak.zip"]); await pg.click("#b-udf-word"); print("zip udf-word:", await wait_done("udf-word"))
+    await pg.goto(B+"/udf-pdf-cevirme/"); await pg.set_input_files("#f-udf-pdf",["fx/faturalar.zip"]); await pg.click("#b-udf-pdf"); print("udf'siz zip:", await wait_done("udf-pdf"))
+    await pg.goto(B+"/"); await pg.set_input_files("#pick","fx/uyap-evrak.zip"); await pg.wait_for_selector("#pick-choice button"); print("zip seçenekleri:", await pg.inner_text("#pick-choice"))
+    # 10) word-udf ve pdf-udf
+    await pg.goto(B+"/word-udf-cevirme/"); await pg.set_input_files("#f-word-udf","fx/dilekce.docx"); await pg.click("#b-word-udf"); print("word-udf:", await wait_done("word-udf"))
+    await pg.goto(B+"/pdf-udf-cevirme/"); await pg.set_input_files("#f-pdf-udf","fx/dilekce.pdf"); await pg.click("#b-pdf-udf"); print("pdf-udf:", await wait_done("pdf-udf"))
     print("HATALAR:", errs[:5])
     await b.close()
 asyncio.run(main()); srv.terminate()

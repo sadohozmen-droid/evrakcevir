@@ -3,7 +3,7 @@ title: UDF Dosyası Açılmıyor mu? Nedenleri ve Çözümü (.zip Dahil)
 h1: UDF dosyası açılmıyor: nedenleri ve çözümü
 description: UDF dosyası çift tıklayınca açılmıyor, .zip olarak iniyor ya da hata veriyorsa nedenini tablodan bulun. Uzantı düzeltme, editör ve programsız çözüm adımları.
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-19
 tools: udf-pdf, udf-word
 ---
 UDF dosyası çoğunlukla bilgisayarda UYAP Doküman Editörü kurulu olmadığı için açılmaz; Windows, Mac ve telefonlar bu biçimi kendiliğinden tanımaz. Dosya .zip uzantısıyla indiyse adını .udf olarak düzeltmeniz yeterlidir. Belgeyi yalnızca okumak istiyorsanız en kısa yol, dosyayı tarayıcıda [PDF'e çevirmektir](/udf-pdf-cevirme/).
@@ -17,7 +17,7 @@ Sorunun nedenini aşağıdaki tablodan bulabilirsiniz:
 | Gördüğünüz durum | Olası neden | Çözüm |
 |---|---|---|
 | Çift tıklayınca "nasıl açmak istiyorsunuz?" diye soruyor | Bilgisayarda UDF'yi tanıyan program yok | Dosyayı [PDF'e çevirin](/udf-pdf-cevirme/) ya da Doküman Editörü'nü kurun |
-| Dosya adı .zip ya da .udf.zip ile bitiyor | Dosya ZIP olarak kaydedilmiş | Uzantıyı .udf olarak düzeltin (aşağıda) |
+| Dosya adı .zip ya da .udf.zip ile bitiyor | Dosya ZIP olarak kaydedilmiş | Uzantıyı .udf olarak düzeltin (aşağıda) ya da .zip dosyasını doğrudan [PDF'e çevirin](/udf-pdf-cevirme/) |
 | Başka bir program (arşiv ya da disk programı) açılıyor | .udf uzantısı yanlış programla ilişkilendirilmiş | "Birlikte aç" ile UYAP Editör'ü seçin |
 | Editör kurulu ama "javaw" hatası, siyah ekran | Java ya da editör ayarı sorunu | [UYAP Doküman Editörü rehberindeki](/rehber/uyap-dokuman-editoru-nedir/) adımlar |
 | Dosya adı .imz ile bitiyor | Belge e-imzalı zarfın içinde | [.imz dosyası nedir](/rehber/imz-dosyasi-nedir/) rehberine bakın |
@@ -37,7 +37,7 @@ Windows'ta düzeltmek için:
 
 Mac'te Finder → Ayarlar → İleri Düzey bölümünde "Tüm dosya adı uzantılarını göster"i açın, ardından dosyanın adını aynı şekilde düzeltin.
 
-Dosyayı "Klasöre çıkart" ile açmayın. Çıkan `content.xml` belgenin ham verisidir; okunabilir bir sayfa değildir. Adını düzelttiğiniz dosyayı Doküman Editörü'yle açabilir ya da [UDF → PDF aracına](/udf-pdf-cevirme/) bırakabilirsiniz. Araç yalnızca adı .udf ile biten dosyaları kabul ettiği için önce adı düzeltmeniz gerekir.
+Dosyayı "Klasöre çıkart" ile açmayın. Çıkan `content.xml` belgenin ham verisidir; okunabilir bir sayfa değildir. Adını düzelttiğiniz dosyayı Doküman Editörü'yle açabilirsiniz. Belgeyi yalnızca okumak istiyorsanız adı düzeltmeniz de gerekmez: .zip dosyasını doğrudan [UDF → PDF aracına](/udf-pdf-cevirme/) bırakın. Araç ZIP'in kendisi bir UDF ise onu, içinde .udf dosyaları varsa hepsini PDF'e çevirir.
 
 ## Çift tıklayınca yanlış program açılıyorsa ne yapmalı?
 
@@ -79,7 +79,7 @@ Dönüşüm tarayıcınızda yapılır, dosya internete yüklenmez. Metin, parag
 ## Sık sorulan sorular
 
 ### UDF dosyası neden .zip olarak iniyor?
-UDF dosyası yapı olarak sıkıştırılmış bir paket olduğu için bazı tarayıcı, e-posta ya da güvenlik programları onu ZIP sanıp adına .zip ekleyebilir. Dosyanın adını .udf ile bitecek şekilde düzeltmeniz yeterlidir; içerik bozulmaz.
+UDF dosyası yapı olarak sıkıştırılmış bir paket olduğu için bazı tarayıcı, e-posta ya da güvenlik programları onu ZIP sanıp adına .zip ekleyebilir. Dosyanın adını .udf ile bitecek şekilde düzeltmeniz yeterlidir; içerik bozulmaz. PDF'e ya da Word'e çevirecekseniz .zip dosyasını adını değiştirmeden araca bırakabilirsiniz.
 
 ### UDF dosyasını ZIP gibi açıp okuyabilir miyim?
 Hayır, okunabilir bir belge elde etmezsiniz. Paketin içinden çıkan `content.xml` belgenin ham verisidir. Belgeyi okumak için Doküman Editörü'nü kullanın ya da dosyayı PDF'e çevirin.
