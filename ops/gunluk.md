@@ -63,3 +63,4 @@
 - 2026-12-18: Site izleme eklendi (.github/workflows/site-izleme.yml + ops/izleme/): her sabah 08:00'de evrakcevir, aymati, teknikisg.com ve teknikisg.com.tr açılıyor mu, SSL ve panel bitiş tarihleri (bitisler.txt) kontrol edilir; sorun olursa GitHub issue açılır. Natro DNS'e www.evrakcevir.com CNAME → sadohozmen-droid.github.io eklendi.
 - 2026-12-18: Site izlemeden omegaproje.com çıkarıldı (artık kullanılmıyor).
 - 2026-12-19: Günlük rapor (Search Console rakamı yine alınamadı: Supermetrics sorgu hakkı). Site izleme kaydına göre ana adres açık, www.evrakcevir.com SSL sertifika hatası veriyor. Tabloda 'uyap web editör' niyeti güncellendi. Site değişikliği yok.
+- 2026-12-19: Site izleme: saat 07:23'e alındı (05:00 UTC'deki ilk zamanlanmış çalışma GitHub'da hiç başlamadı), geçici hatalarda 3 deneme.

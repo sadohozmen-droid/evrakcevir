@@ -10,6 +10,7 @@ import os
 import socket
 import ssl
 import sys
+import time
 import urllib.request
 
 UYARI_GUN = 30
@@ -25,7 +26,18 @@ SITELER = [
 ]
 
 
-def site_kontrol(url):
+def site_kontrol(url, deneme=3):
+    """Geçici DNS/ağ hatalarında 30 sn arayla yeniden dener."""
+    for i in range(deneme):
+        hata = _site_kontrol(url)
+        if not hata:
+            return None
+        if i < deneme - 1:
+            time.sleep(30)
+    return hata
+
+
+def _site_kontrol(url):
     req = urllib.request.Request(url, headers={"User-Agent": "site-izleme/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
@@ -42,7 +54,7 @@ def ssl_kalan_gun(host):
         with ctx.wrap_socket(s, server_hostname=host) as ss:
             bitis = ss.getpeercert()["notAfter"]
     t = dt.datetime.strptime(bitis, "%b %d %H:%M:%S %Y %Z")
-    return (t - dt.datetime.utcnow()).days
+    return (t - dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)).days
 
 
 def bitisler():
