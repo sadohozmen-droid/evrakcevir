@@ -49,4 +49,4 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | e-defter berat dosyası görüntüleme, e-defter xml açma | yeni sayfa ancak araç fikri 14 yapılırsa; yapılmazsa açılmaz | planlı |
 | eyp görüntüleyici, eyp üst yazı ve ekleri indirme, şifreli eyp açılmıyor | /eyp-dosyasi-acma/ (başlık/SSS) | yayında |
 | sade istifa dilekçesi, kısa istifa dilekçesi | /istifa-dilekcesi/ (SSS; kısa metin örneği) | planlı |
-| uyap web udf görüntüleyici, uyap editör web (Haziran 2026'da duyurulduğu yalnız tamindir.com'da görüldü) | /rehber/udf-dosyasi-nasil-acilir/ (bölüm; yalnız uyap.gov.tr / adalet.gov.tr duyurusundan doğrulanırsa) | planlı |
+| uyap web udf görüntüleyici, uyap web editör, uyap editör web | /rehber/uyap-dokuman-editoru-nedir/ ve /rehber/udf-dosyasi-nasil-acilir/ (bölüm; resmî duyuru uyap.gov.tr/uyap-web-editor-yayinda ve udf.adalet.gov.tr arama sonucunda görüldü, içerikleri okunup giriş koşulu ve yerel dosya açma doğrulanmadan yazılmasın) | planlı |
