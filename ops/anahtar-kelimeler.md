@@ -53,3 +53,4 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | e-fatura görüntülenmiyor, e-fatura xml'de yalnız kod görünüyor, chrome e-fatura açılmıyor (XSLT) | /rehber/e-fatura-xml-dosyasi-nasil-acilir/ (bölüm; Chrome 158 bilgisi developer.chrome.com'dan) | planlı |
 | eyp 1.3 2.0 2.1 farkı, eyp sürümleri, eyp açıldı ama ekler görünmüyor | /rehber/eyp-dosyasi-nedir/ (bölüm + SSS; sürüm tarihleri yalnız tccb.gov.tr/resmiyazisma/eyp/ sayfalarından doğrulanarak; rehberdeki Teknik Rehber yayımcısı bilgisi de aynı anda kontrol edilsin) | planlı |
 | online udf editörü, udf dosyası düzenleme, web udf editörü (üçüncü taraf) | yeni sayfa ancak araç fikri 5 yapılırsa; yapılmazsa /udf-word-cevirme/ (SSS: Word'de düzenleyip UDF'ye geri çevirme) | planlı |
+| suç duyurusu dilekçesi, suç duyurusu dilekçe örneği, şikâyet ile suç duyurusu farkı | /rehber/sikayet-dilekcesi-ornegi/ (bölüm + SSS; fark yalnız adalet.gov.tr kaynağından doğrulanarak) | planlı |

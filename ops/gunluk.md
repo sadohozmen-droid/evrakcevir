@@ -65,3 +65,4 @@
 - 2026-12-19: Rakip analizi (ops/raporlar/rakip-2026-12-19.md): EYP sayfamız 'eyp dosyası açma' aramasında yeniden ilk sayfada (5.); UDF→PDF'te legai.tr ve ictihatpro.com yeni, tarayıcıda UDF editörleri çoğalıyor. 3 planlı niyet ve 2 araç fikri (18-19) eklendi. Site değişikliği yok.
 - 2026-12-19: Günlük rapor (Search Console rakamı yine alınamadı: Supermetrics sorgu hakkı). Site izleme kaydına göre ana adres açık, www.evrakcevir.com SSL sertifika hatası veriyor. Tabloda 'uyap web editör' niyeti güncellendi. Site değişikliği yok.
 - 2026-12-19: Site izleme: saat 07:23'e alındı (05:00 UTC'deki ilk zamanlanmış çalışma GitHub'da hiç başlamadı), geçici hatalarda 3 deneme.
+- 2026-12-20: Günlük rapor (Search Console rakamı üçüncü gündür alınamadı: Supermetrics sorgu hakkı). UYAP araç sayfaları değişikliği (#5) sahibin onayını bekliyor. Tabloya planlı 'suç duyurusu dilekçesi' niyeti eklendi. Site değişikliği yok.
