@@ -66,3 +66,4 @@
 - 2026-12-19: Günlük rapor (Search Console rakamı yine alınamadı: Supermetrics sorgu hakkı). Site izleme kaydına göre ana adres açık, www.evrakcevir.com SSL sertifika hatası veriyor. Tabloda 'uyap web editör' niyeti güncellendi. Site değişikliği yok.
 - 2026-12-19: Site izleme: saat 07:23'e alındı (05:00 UTC'deki ilk zamanlanmış çalışma GitHub'da hiç başlamadı), geçici hatalarda 3 deneme.
 - 2026-12-20: Günlük rapor (Search Console rakamı üçüncü gündür alınamadı: Supermetrics sorgu hakkı). UYAP araç sayfaları değişikliği (#5) sahibin onayını bekliyor. Tabloya planlı 'suç duyurusu dilekçesi' niyeti eklendi. Site değişikliği yok.
+- 2026-12-21: Günlük rapor + haftalık özet (Search Console rakamı dördüncü gündür alınamadı: Supermetrics sorgu hakkı). Site izlemenin zamanlanmış çalışması 20 Aralık'ta ~6 saat gecikmeyle gerçekleşti; www sertifika hatası sürüyor. Site değişikliği yok.
