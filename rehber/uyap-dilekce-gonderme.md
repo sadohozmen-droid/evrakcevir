@@ -3,7 +3,7 @@ title: UYAP'a Dilekçe Nasıl Gönderilir? e-İmza ve Dosya Biçimi
 h1: UYAP'a dilekçe nasıl gönderilir?
 description: UYAP Vatandaş Portal'dan dilekçe göndermek için e-imza gerekir. Dilekçeyi UDF ya da PDF hazırlama, ekleri ekleme ve e-imzası olmayanlar için yollar adım adım.
 date: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-21
 tools: word-udf, pdf-udf, dilekce, sikistir
 ---
 Vatandaş olarak UYAP'a dilekçeyi **UYAP Vatandaş Portal** (vatandas.uyap.gov.tr) üzerinden, **elektronik imzayla giriş yaparak** gönderirsiniz. e-Devlet şifresiyle girdiğinizde dosyanızı görebilir ve harç ödeyebilirsiniz, ama dava açamaz ve dosyaya evrak gönderemezsiniz. e-imzanız yoksa dilekçenizi yazdırıp imzalayarak adliyeye elden verebilir ya da bir avukat aracılığıyla gönderebilirsiniz.
@@ -22,7 +22,7 @@ e-Devlet şifresiyle giriş, mobil imzayla giriş ve e-imzayla giriş portalda �
 
 ## e-Devlet şifresiyle UYAP'a dilekçe gönderilebilir mi?
 
-Hayır. UYAP'ın hizmet sayfasına göre e-Devlet şifresiyle giren vatandaşlar dosya ve evrak görüntüleme, harç hesaplama ve tarafı oldukları dosyalara harç/masraf ödeme gibi işlemleri yapabilir. Hukuk ve idari dava açma ile dava ve icra dosyalarına evrak gönderme ise yalnızca "Elektronik İmza sahibi" vatandaşlar için sayılıyor.
+Hayır. UYAP'ın hizmet sayfasına göre e-Devlet şifresiyle giren vatandaşlar dosya ve evrak görüntüleme, harç hesaplama ve tarafı oldukları dosyalara harç/masraf ödeme gibi işlemleri yapabilir. Hukuk ve idari dava açma ile dava ve icra dosyalarına evrak gönderme ise yalnızca "Elektronik İmza sahibi" vatandaşlar için sayılıyor. Dosyanızdaki evrakları e-Devlet şifresiyle görme adımları [UYAP'ta dava dosyası evrakı nasıl görülür?](/rehber/uyap-evrak-goruntuleme/) rehberinde.
 
 ## Dilekçe UDF olarak mı hazırlanmalı?
 

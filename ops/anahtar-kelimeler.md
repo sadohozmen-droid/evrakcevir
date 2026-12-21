@@ -38,12 +38,13 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | eyp pdf'e çevirme, eyp to pdf | /eyp-dosyasi-acma/ (SSS) | yayında |
 | udf dosyası açılmıyor, udf .zip olarak iniyor (indirme/uzantı sorunları) | /rehber/udf-dosyasi-acilmiyor/ (editör hataları ayrıntısı /rehber/uyap-dokuman-editoru-nedir/'de) | yayında |
 | e-imza doğrulama, e-imzalı belge nasıl doğrulanır, eyp imzası nasıl doğrulanır, eyp imza geçerli mi | /rehber/e-imza-dogrulama/ (araç doğrulamaz; doğrulama mantığı ve program yolu anlatılır) | yayında |
+| uyap evrak görüntüleme, uyap dava dosyası evrakları nasıl görülür / indirilir, e-devlet icra dosyası evrak görme | /rehber/uyap-evrak-goruntuleme/ | yayında |
 | e-arşiv fatura görüntüleme programı | /rehber/e-fatura-xml-dosyasi-nasil-acilir/ (SSS) | planlı |
 | tc kimlik kartı boyutu, kimlik boyutu kaç cm | /kimlik-on-arka-tek-sayfa/ (SSS) | yayında |
 | pdf 1 mb yapma, pdf 500 kb / 100 kb yapma (KB hedefli küçültme) | /pdf-kucultme/ (başlık/SSS; aracın özel hedef alanı zaten var) | planlı |
-| udf açmak için uyap hesabı gerekir mi, udf uzantısını pdf yapmak işe yarar mı | /rehber/udf-dosyasi-nasil-acilir/ ve /rehber/udf-dosyasi-acilmiyor/ (SSS) | planlı |
+| udf açmak için uyap hesabı gerekir mi, udf uzantısını pdf yapmak işe yarar mı | /rehber/udf-dosyasi-nasil-acilir/ (SSS) | yayında |
 | uyap doküman editörü e-imza atılamıyor, uyap e-imza ile giriş değişikliği | /rehber/uyap-dokuman-editoru-nedir/ (bölüm + SSS; yalnız uyap.gov.tr duyurusundan doğrulanarak) | planlı |
-| eyp nasıl oluşturulur, ptt kep eyp oluşturma | rehber ya da /rehber/eyp-dosyasi-nedir/ (SSS; araç EYP oluşturmaz, yalnız KEP sağlayıcısının resmî yardım sayfasından doğrulanarak) | planlı |
+| eyp nasıl oluşturulur, ptt kep eyp oluşturma | rehber ya da /rehber/eyp-dosyasi-nedir/ (SSS; araç EYP oluşturmaz, yalnız KEP sağlayıcısının resmî yardım sayfasından doğrulanarak; 21 Aralık'ta bakıldı: yalnız 2015 tarihli PTT KEP geliştirici kılavuzu bulundu, şirket/kişinin web arayüzünden EYP oluşturup oluşturamadığı doğrulanamadı) | planlı |
 | toplu udf pdf çevirme, uyap zip'indeki udf'leri pdf yapma, e-imzalı udf pdf'e çevrilince imza ne olur | /udf-pdf-cevirme/ (SSS; ZIP girişi araçta yoksa önce araç fikri 12) | planlı |
 | indirilecek kdv listesi excel, e-fatura xml'den kdv listesi | /e-fatura-xml-excel-aktarma/ (SSS; liste biçimi yalnız gib.gov.tr / İVD duyurusundan doğrulanarak; araç fikri 13) | planlı |
 | e-defter berat dosyası görüntüleme, e-defter xml açma | yeni sayfa ancak araç fikri 14 yapılırsa; yapılmazsa açılmaz | planlı |

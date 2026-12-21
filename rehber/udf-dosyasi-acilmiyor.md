@@ -3,7 +3,7 @@ title: UDF Dosyası Açılmıyor mu? Nedenleri ve Çözümü (.zip Dahil)
 h1: UDF dosyası açılmıyor: nedenleri ve çözümü
 description: UDF dosyası çift tıklayınca açılmıyor, .zip olarak iniyor ya da hata veriyorsa nedenini tablodan bulun. Uzantı düzeltme, editör ve programsız çözüm adımları.
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-21
 tools: udf-pdf, udf-word
 ---
 UDF dosyası çoğunlukla bilgisayarda UYAP Doküman Editörü kurulu olmadığı için açılmaz; Windows, Mac ve telefonlar bu biçimi kendiliğinden tanımaz. Dosya .zip uzantısıyla indiyse adını .udf olarak düzeltmeniz yeterlidir. Belgeyi yalnızca okumak istiyorsanız en kısa yol, dosyayı tarayıcıda [PDF'e çevirmektir](/udf-pdf-cevirme/).
@@ -64,7 +64,7 @@ Sorun bilgisayarınızdaki dosyada değil de Vatandaş Portalı'ndaki evrakı a�
 3. Tarayıcı ayarlarından portal için açılır pencerelere (pop-up) izin verin.
 4. Bilgisayarınızda UYAP Editör Programı'nın kurulu olduğundan emin olun.
 
-Evrakı indirebildiyseniz, yukarıdaki yollarla bilgisayarınızda da açabilirsiniz.
+Evrakı indirebildiyseniz, yukarıdaki yollarla bilgisayarınızda da açabilirsiniz. Dosyanızı ve evrak listesini portalda nasıl bulacağınızı adım adım [UYAP'ta dava dosyası evrakı nasıl görülür?](/rehber/uyap-evrak-goruntuleme/) rehberinde anlattık.
 
 ## Programsız en kısa çözüm nedir?
 

@@ -3,14 +3,14 @@ title: UDF Dosyası Nasıl Açılır? Programsız 3 Yol (Telefon Dahil)
 h1: UDF dosyası nasıl açılır?
 description: UYAP'tan inen UDF dosyasını UYAP Doküman Editörü ile, programsız PDF'e çevirerek ya da Word'e aktararak açmanın yolları. Telefonda açma ve sık hatalar.
 date: 2026-11-16
-updated: 2026-12-18
+updated: 2026-12-21
 tools: udf-pdf, udf-word, word-udf
 ---
 UDF dosyasını açmanın en hızlı yolu, dosyayı tarayıcıda PDF'e çevirmektir. Bilgisayarınıza program kurmanız gerekmez, telefonda da çalışır. Aşağıda üç yolu da anlatıyoruz.
 
 ## UDF dosyası nedir?
 
-UDF, UYAP'ın (Ulusal Yargı Ağı Projesi) kendi belge biçimidir. Mahkeme kararları, tensip zaptları, tebligatlar ve UYAP üzerinden hazırlanan dilekçeler bu uzantıyla iner. Windows ve telefonlar bu biçimi tanımadığı için dosyaya çift tıkladığınızda açılmaz.
+UDF, UYAP'ın (Ulusal Yargı Ağı Projesi) kendi belge biçimidir. Mahkeme kararları, tensip zaptları, tebligatlar ve UYAP üzerinden hazırlanan dilekçeler bu uzantıyla iner. Dava dosyanızdaki evrakları portaldan nasıl bulup indireceğinizi [UYAP'ta dava dosyası evrakı nasıl görülür?](/rehber/uyap-evrak-goruntuleme/) rehberinde anlattık. Windows ve telefonlar bu biçimi tanımadığı için dosyaya çift tıkladığınızda açılmaz.
 
 ## 1. Yol: UDF'yi PDF'e çevirin (program gerekmez)
 
@@ -46,3 +46,9 @@ Evrakçevir'de dönüşüm tarayıcınızda yapılır ve dosya hiçbir sunucuya 
 
 ### PDF'e çevrilen UDF resmî belge yerine geçer mi?
 Hayır. PDF, belgeyi okumanız ve paylaşmanız için bir kopyadır. Resmî işlemlerde belgenin UYAP'taki aslı geçerlidir.
+
+### UDF açmak için UYAP hesabı ya da e-imza gerekir mi?
+Hayır. Bilgisayarınıza ya da telefonunuza inmiş bir .udf dosyasını açmak için UYAP'a giriş yapmanız gerekmez; dosyayı [UDF → PDF aracına](/udf-pdf-cevirme/) bırakmanız yeterlidir. UYAP girişi yalnızca evrakı portaldan indirmek için gerekir; bunun için de e-Devlet şifresi yeterlidir.
+
+### UDF dosyasının uzantısını .pdf yapmak işe yarar mı?
+Hayır, işe yaramaz. UDF, içinde belgenin metnini ve biçim bilgisini tutan sıkıştırılmış bir pakettir; adını .pdf yapmak içeriğini PDF'e dönüştürmez ve dosya PDF okuyucuda hata verir. Dosyanın adını .udf olarak bırakıp bir dönüştürücüyle PDF'e çevirmeniz gerekir.
