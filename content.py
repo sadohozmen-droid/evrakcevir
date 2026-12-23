@@ -96,7 +96,7 @@ TOOL_TEXT = {
    faq_override={}),
  "sikistir": dict(
    title="PDF Küçültme – Dosya Yüklemeden 1 MB, 2 MB Altına Düşürün",
-   desc="PDF dosyasını başvuru sisteminin sınırına göre 1, 2, 5 ya da 10 MB altına küçültün. Hedef boyutu seçin, araç kademeli sıkıştırsın. Dosya sunucuya yüklenmez.",
+   desc="PDF'i başvuru sınırına göre 1 MB, 2 MB, 500 KB ya da daha küçük bir hedefin altına küçültün. Hedefi seçin, araç kademeli sıkıştırsın. Dosya sunucuya yüklenmez.",
    who="Üniversite, burs, iş ve ihale sistemlerine boyut sınırı olan belge yükleyenler.",
    how="Önce kalite kaybı olmayan küçültme denenir. Yetmezse sayfalar görüntüye çevrilip çözünürlük kademeli olarak düşürülür; hedefin altına inen ilk, yani en kaliteli sonuç verilir. Siyah-beyaz seçeneği boyutu daha da azaltır.",
    gets=["Hedef boyutun altında bir PDF", "İnilemezse en küçük sonuç ve ne yapılabileceğine dair öneri"],

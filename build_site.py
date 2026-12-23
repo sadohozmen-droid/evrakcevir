@@ -205,7 +205,7 @@ TOOLS = [
             ("JPG fotoğrafları PDF'e ekleyebilir miyim?", "Evet. JPG ve PNG fotoğraflar PDF'lerle birlikte eklenebilir; her fotoğraf A4 sayfaya ortalanır, yatay fotoğraflar yatay sayfaya yerleşir."),
             ("Telefonda PDF birleştirebilir miyim?", "Evet. Sayfa telefon tarayıcısında da çalışır; dosyaları \"Dosyalar\" uygulamasından ya da galeriden seçebilirsiniz."),
             ("Kaç dosya birleştirebilirim?", "Bir sınır yok. Çok büyük dosyalarda işlem cihazınızın belleğine bağlı olarak biraz uzun sürebilir."),
-            ("e-Devlet barkodlu belgeler bozulur mu?", "Hayır. PDF sayfaları olduğu gibi kopyalanır, barkod ve karekod korunur."),
+            ("e-Devlet barkodlu belgeler bozulur mu?", "Hayır. PDF sayfaları olduğu gibi kopyalanır, barkod ve karekod korunur. Birleşik dosyayı alan kurum belgeleri barkod numarasıyla doğrulayabilir; adımlar [e-Devlet belgesi nasıl doğrulanır](/rehber/e-devlet-belge-dogrulama/) rehberinde."),
             ("Dosyalarım bir sunucuya yükleniyor mu?", "Hayır. Birleştirme tarayıcınızın içinde yapılır; PDF'ler ve fotoğraflar hiçbir sunucuya gönderilmez. Kimlik, diploma ya da adli sicil kaydı gibi kişisel belgeleri gönül rahatlığıyla birleştirebilirsiniz."),
             ("Kimlik fotokopisini başvuru belgelerine nasıl eklerim?", "Önce kimliğin ön ve arka yüzünü [kimlik ön arka tek sayfa](/kimlik-on-arka-tek-sayfa/) aracında tek sayfalık PDF yapın, sonra bu PDF'i diğer belgelerle birlikte buraya ekleyip sıralayın. Fotoğrafı nasıl çekeceğiniz [kimlik fotokopisi nasıl çekilir](/rehber/kimlik-fotokopisi-nasil-cekilir/) rehberinde."),
             ("Birleşik dosya çok büyük oldu, ne yapmalıyım?", "\"PDF'i boyut sınırına göre küçült\" aracıyla dosyayı istediğiniz MB sınırının altına indirebilirsiniz.")]),
@@ -222,6 +222,9 @@ TOOLS = [
        faq=[("PDF küçültünce kalite düşer mi?", "Önce kayıpsız küçültme denenir. Yetmezse sayfalar görüntüye çevrilir. Bu durumda metin seçilemez ama belge okunur kalır. Araç hedefe inen en yüksek kaliteli sonucu seçer."),
             ("Sınırın altına inemedi, ne yapabilirim?", "\"Siyah-beyaz yap\" seçeneğini açın. Hâlâ inmiyorsa belgeyi parçalara ayırıp ayrı ayrı yüklemeyi deneyin."),
             ("Başvuru sistemi küçülen dosyayı yine reddediyor, ne yapmalıyım?", "Sistem 1 MB'ı 1.000 KB sayıyor olabilir. \"Başka\"yı seçip bir alt değeri (örneğin 1 MB yerine 0,9 MB) yazın ve yeniden küçültün. Sınırın KB ile verildiği durumlar ve e-Devlet belgelerinde karekod kontrolü [başvuru için PDF küçültme](/rehber/basvuru-icin-pdf-kucultme/) rehberinde."),
+            ("PDF 1 MB nasıl yapılır?", "Hedef olarak \"1 MB\"ı seçip \"Küçült\"e basın; araç dosyayı 1 MB'ın biraz altına indirir. Sistem yine reddederse \"Başka\"yı seçip 0,9 yazın."),
+            ("PDF 500 KB ya da 100 KB nasıl yapılır?", "\"Başka\"yı seçip hedefi MB olarak yazın: 500 KB için 0,4 ya da 0,45, 200 KB için 0,18, 100 KB için 0,09 gibi bir alt değer girin. Çok küçük hedeflerde \"Siyah-beyaz yap\"ı açın ve gereksiz sayfaları önce [sayfa ayırma](/pdf-sayfa-ayirma/) aracıyla silin; çok sayfalı taramalar 100 KB'ın altına inmeyebilir."),
+            ("Küçültülen e-Devlet belgesi doğrulanır mı?", "Barkod numarası ve karekod okunur kaldıkça kurum belgeyi doğrulayabilir. Küçülttükten sonra PDF'i açıp karekodu telefonla okutmayı deneyin; doğrulama adımları [e-Devlet belgesi nasıl doğrulanır](/rehber/e-devlet-belge-dogrulama/) rehberinde."),
             ("Dosyam yükleniyor mu?", "Hayır. Küçültme tarayıcınızda yapılır, dosya hiçbir sunucuya gönderilmez.")]),
 ]
 

@@ -3,7 +3,7 @@ title: e-İmza Doğrulama: e-İmzalı Belge Geçerli mi, Nasıl Bakılır?
 h1: e-İmzalı belge nasıl doğrulanır?
 description: e-İmzalı .imz, EYP ve PDF belgenin imzası geçerli mi? Doğrulamanın neye baktığı, hangi programla yapıldığı ve barkodlu e-Devlet belgesinden farkı burada.
 date: 2026-12-14
-updated: 2026-12-17
+updated: 2026-12-23
 tools: imz, eyp
 ---
 e-İmzalı bir belgenin imzası, imzalı dosyanın aslı bir **e-imza programına** açtırılarak doğrulanır. Program, belgenin imzadan sonra değişip değişmediğine, imzalayanın sertifikasının geçerli olup olmadığına ve sertifikanın iptal edilip edilmediğine bakar; sonuç "geçerli", "geçersiz" ya da "eksik" çıkar. Belgeyi yalnızca okumak için programa gerek yoktur; imzanın geçerliliğini anlamak için ise gerekir.
@@ -54,7 +54,7 @@ Dosya türüne göre yol şöyledir:
 
 ## e-Devlet barkodlu belge ile e-imzalı belge aynı şey mi?
 
-Hayır. e-Devlet Kapısı'ndan aldığınız barkodlu belgeler (öğrenci belgesi, adli sicil kaydı gibi) e-imza programıyla değil, [turkiye.gov.tr Belge Doğrulama](https://www.turkiye.gov.tr/belge-dogrulama) hizmetinde **barkod numarasıyla** ya da e-Devlet mobil uygulamasında karekod okutularak doğrulanır. Kurumlardan gelen resmî yazının altında ayrıca bir doğrulama adresi ve kodu yazıyorsa, yazıyı o adreste kontrol edebilirsiniz.
+Hayır. e-Devlet Kapısı'ndan aldığınız barkodlu belgeler (öğrenci belgesi, adli sicil kaydı gibi) e-imza programıyla değil, [turkiye.gov.tr Belge Doğrulama](https://www.turkiye.gov.tr/belge-dogrulama) hizmetinde **barkod numarasıyla** ya da e-Devlet mobil uygulamasında karekod okutularak doğrulanır. Adım adım anlatım [e-Devlet belgesi nasıl doğrulanır](/rehber/e-devlet-belge-dogrulama/) rehberinde. Kurumlardan gelen resmî yazının altında ayrıca bir doğrulama adresi ve kodu yazıyorsa, yazıyı o adreste kontrol edebilirsiniz.
 
 ## Evrakçevir imza doğrular mı?
 
