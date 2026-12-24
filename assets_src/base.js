@@ -169,6 +169,22 @@ function runStyleFrom(a) {
   if (a.foreground && /^-?\d+$/.test(a.foreground)) { const v = +a.foreground; s.color = [(v >> 16) & 255, (v >> 8) & 255, v & 255]; }
   return s;
 }
+/* UYAP'tan inen .zip: içindeki (alt klasörler dahil) .udf dosyalarını çıkarır.
+   İçinde .udf yoksa ama kökte content.xml varsa ZIP'in kendisi uzantısı .zip'e dönmüş bir UDF'dir. */
+async function expandUdfZips(files) {
+  const out = [];
+  for (const f of files) {
+    if (!/\.zip$/i.test(f.name)) { out.push(f); continue; }
+    let zip;
+    try { zip = await JSZip.loadAsync(await f.arrayBuffer()); }
+    catch (e) { out.push({ name: f.name, error: "ZIP dosyası açılamadı. Dosya eksik inmiş olabilir; UYAP'tan yeniden indirmeyi deneyin." }); continue; }
+    const udfs = zip.file(/\.udf$/i).filter(z => !/(^|\/)__MACOSX\//.test(z.name));
+    if (udfs.length) { for (const z of udfs) out.push(new File([await z.async("blob")], z.name.split("/").pop())); }
+    else if (zip.file("content.xml")) out.push(new File([await f.arrayBuffer()], f.name.replace(/\.zip$/i, "").replace(/\.udf$/i, "") + ".udf"));
+    else out.push({ name: f.name, error: "ZIP içinde .udf dosyası bulunamadı." });
+  }
+  return out;
+}
 async function readUdfFile(file) {
   const buf = await file.arrayBuffer();
   let xml = null;
@@ -904,15 +920,16 @@ async function imageToJpegBytes(img, { rot = 0, maxSide = 2000, gray = false, qu
 
 /* UDF -> PDF */
 if (document.getElementById("f-udf-pdf")) {
-const sUdfPdf = fileList("udf-pdf", { accept: /\.udf$/i });
+const sUdfPdf = fileList("udf-pdf", { accept: /\.(udf|zip)$/i });
 runner("udf-pdf", async () => {
-  const out = [];
-  for (let i = 0; i < sUdfPdf.files.length; i++) {
-    const f = sUdfPdf.files[i];
-    setStatus("udf-pdf", `${i + 1}/${sUdfPdf.files.length}: ${f.name} dönüştürülüyor…`);
+  const out = [], files = await expandUdfZips(sUdfPdf.files);
+  for (let i = 0; i < files.length; i++) {
+    const f = files[i];
+    if (!(f instanceof Blob)) { out.push(f); continue; }
+    setStatus("udf-pdf", `${i + 1}/${files.length}: ${f.name} dönüştürülüyor…`);
     try { const m = await readUdfFile(f); out.push({ name: baseName(f.name) + ".pdf", blob: await modelToPdf(m) }); }
     catch (e) { console.error(e); out.push({ name: f.name, error: e.userMsg || "Dönüştürülemedi: " + e.message }); }
-    setProgress("udf-pdf", (i + 1) / sUdfPdf.files.length);
+    setProgress("udf-pdf", (i + 1) / files.length);
   }
   showResults("udf-pdf", out);
   const ok = out.filter(o => !o.error).length;
@@ -921,15 +938,16 @@ runner("udf-pdf", async () => {
 }
 /* UDF -> Word */
 if (document.getElementById("f-udf-word")) {
-const sUdfWord = fileList("udf-word", { accept: /\.udf$/i });
+const sUdfWord = fileList("udf-word", { accept: /\.(udf|zip)$/i });
 runner("udf-word", async () => {
-  const out = [];
-  for (let i = 0; i < sUdfWord.files.length; i++) {
-    const f = sUdfWord.files[i];
-    setStatus("udf-word", `${i + 1}/${sUdfWord.files.length}: ${f.name} dönüştürülüyor…`);
+  const out = [], files = await expandUdfZips(sUdfWord.files);
+  for (let i = 0; i < files.length; i++) {
+    const f = files[i];
+    if (!(f instanceof Blob)) { out.push(f); continue; }
+    setStatus("udf-word", `${i + 1}/${files.length}: ${f.name} dönüştürülüyor…`);
     try { const m = await readUdfFile(f); const { blob, skippedImg } = await modelToDocx(m); out.push({ name: baseName(f.name) + ".docx", blob, note: skippedImg ? `${skippedImg} görsel aktarılmadı.` : "" }); }
     catch (e) { console.error(e); out.push({ name: f.name, error: e.userMsg || "Dönüştürülemedi: " + e.message }); }
-    setProgress("udf-word", (i + 1) / sUdfWord.files.length);
+    setProgress("udf-word", (i + 1) / files.length);
   }
   showResults("udf-word", out);
   const ok = out.filter(o => !o.error).length;

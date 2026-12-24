@@ -113,6 +113,11 @@ a.btn{text-decoration:none}
 .guide table{border-collapse:collapse;width:100%;font-size:15px}
 .guide th,.guide td{border:1px solid var(--line);padding:8px 10px;text-align:left}
 .guide a{color:var(--accent)}
+.content .tbl{overflow-x:auto}
+.content table{border-collapse:collapse;width:100%;font-size:15px;margin:0 0 12px}
+.content th,.content td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.content th{background:var(--bg)}
+.content section a{color:var(--accent)}
 @media (max-width:520px){
   /* 3 menü bağlantısı + marka 360-390 px ekrana sığmıyordu (yatay kaydırma): menü ikinci satıra iner */
   header.top .wrap{flex-wrap:wrap;column-gap:8px;row-gap:0;padding-bottom:4px}

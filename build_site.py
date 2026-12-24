@@ -112,6 +112,7 @@ TOOLS = [
        faq=[("UDF dosyası nasıl açılır?", "UDF dosyaları normalde UYAP Doküman Editörü ile açılır. Editörü kurmak istemiyorsanız dosyayı bu sayfada PDF'e çevirip herhangi bir PDF okuyucuyla açabilirsiniz."),
             ("Dosyam bir sunucuya yükleniyor mu?", "Hayır. Dönüşüm tamamen tarayıcınızda yapılır, dosya internete gönderilmez. Bu yüzden gizli dava evrakı için de güvenle kullanabilirsiniz."),
             ("Çıktı aslıyla birebir aynı mı?", "Metin, paragraf hizası, yazı boyutu, kalın ve italik yazı, tablolar ve gömülü görseller aktarılır. Üst bilgi, alt bilgi ve elektronik imza bilgisi PDF'e eklenmez. Resmî işlemlerde belgenin UYAP'taki aslı geçerlidir."),
+            ("UDF dosyası .zip olarak indi, yine de çevrilir mi?", "Evet. .zip dosyasını doğrudan kutuya bırakın; adını değiştirmeniz gerekmez. ZIP'in kendisi bir UDF ise PDF'e çevrilir, içinde birden fazla .udf varsa hepsi ayrı PDF olur ve tek ZIP olarak indirilebilir."),
             ("Telefonda çalışır mı?", "Evet. Android'de Chrome, iPhone'da Safari ile çalışır; uygulama kurmanız gerekmez. Dosyayı İndirilenler ya da Dosyalar uygulamasından seçin, oluşan PDF'i telefonun PDF görüntüleyicisinde açın. WhatsApp'tan gelen dosyalar için adımlar [UDF dosyası telefonda nasıl açılır rehberimizde](/rehber/udf-dosyasi-telefonda-acma/)."),
             ("Ücretli mi, üyelik gerekiyor mu?", "Hayır. Araç ücretsizdir ve üyelik istemez.")]),
   dict(id="udf-word", slug="udf-word-cevirme", tag="UYAP", card="UDF → Word", fmt=(".udf", ".docx"),
@@ -125,6 +126,7 @@ TOOLS = [
        about=["Bir karar metninden alıntı yapmak, eski bir dilekçeyi yeni bir taslağa taşımak ya da UYAP'tan gelen metni düzenlemek için UDF'yi Word'e çevirmek gerekir. Bu araç paragraf hizasını, girintileri, kalın, italik ve altı çizili yazıyı ve tabloları Word belgesine aktarır."],
        faq=[("UDF dosyası Word'e nasıl dönüştürülür?", "Dosyayı bu sayfadaki kutuya bırakıp \"Word'e dönüştür\" düğmesine basmanız yeterlidir. Oluşan .docx dosyası tarayıcınızda hazırlanıp iner; UYAP Doküman Editörü kurmanız gerekmez."),
             ("UDF'yi Word'e çevirince biçim bozulur mu?", "Paragraf hizası, girintiler, satır aralığı, yazı tipi ve boyutu ile tablolar korunur. UDF içindeki görseller Word çıktısına eklenmez. Görselli belgeler için UDF'yi PDF'e çevirin."),
+            ("UYAP'tan gelen ZIP içindeki UDF'leri Word'e çevirebilir miyim?", "Evet. ZIP dosyasını doğrudan bırakın; içindeki (alt klasörlerdekiler dahil) tüm .udf dosyaları ayrı ayrı .docx olarak çevrilir. Dosya .zip uzantısıyla inmiş tek bir UDF ise o da çevrilir."),
             ("Google Dokümanlar'da açabilir miyim?", "Evet. Oluşan .docx dosyasını Google Drive'a yükleyip Google Dokümanlar ile açabilirsiniz."),
             ("Dosyam güvende mi?", "Dönüşüm tarayıcınızda yapılır, dosya hiçbir sunucuya gönderilmez."),
             ("Ücretli mi, üyelik gerekiyor mu?", "Hayır. Araç ücretsizdir ve üyelik istemez.")]),
@@ -154,7 +156,11 @@ TOOLS = [
        about=["PDF olarak elinizde olan bir dilekçeyi ya da metni UYAP'a göndermek için UDF'ye çevirmeniz gerekebilir. Araç PDF'teki metni okur, satır sonlarında bölünmüş kelimeleri birleştirir, paragrafları ayırır ve kalın, italik yazıyı korur."],
        faq=[("PDF'yi UDF'ye nasıl dönüştürürüm?", "PDF dosyasını bu sayfadaki kutuya bırakıp \"UDF'ye dönüştür\" düğmesine basmanız yeterlidir, program kurmanız gerekmez. Araç metni paragraflarıyla okur ve indirilebilir bir .udf dosyası oluşturur. Dosya tarayıcınızda işlenir, sunucuya yüklenmez. UYAP'a göndermeden önce dosyayı UYAP Doküman Editörü'nde açıp kontrol edin."),
             ("Taranmış PDF'i UDF'ye çevirebilir miyim?", "Hayır. Taranmış PDF'ler fotoğraf olduğu için içlerinde metin yoktur. Önce bir OCR aracıyla metne çevrilmeleri gerekir."),
-            ("Tablolar korunuyor mu?", "PDF'ten okunan tablolar düz metin satırlarına dönüşür. Tablolu belgeler için Word aslınız varsa \"Word'ü UDF'ye çevir\" aracı daha iyi sonuç verir.")]),
+            ("Tablolar korunuyor mu?", "PDF'ten okunan tablolar düz metin satırlarına dönüşür. Tablolu belgeler için Word aslınız varsa \"Word'ü UDF'ye çevir\" aracı daha iyi sonuç verir."),
+            ("Sayfa numaraları ve üst bilgi ne oluyor?", "PDF'te sayfa numarası, üst bilgi ya da alt bilgi olarak görünen metinler UDF'ye sıradan paragraf olarak geçer. UYAP Doküman Editörü'nde açıp bu satırları silebilirsiniz."),
+            ("Şifreli PDF'i UDF'ye çevirebilir miyim?", "Açılış şifresi olan PDF okunamaz; araç \"Bu PDF şifreli\" uyarısı verir. Önce PDF'i şifresiyle açıp şifresiz bir kopya olarak kaydedin."),
+            ("Dosyam bir sunucuya yükleniyor mu?", "Hayır. PDF tarayıcınızda okunur ve UDF yine tarayıcınızda oluşturulur; dosya hiçbir sunucuya gönderilmez."),
+            ("Ücretli mi, üyelik gerekiyor mu?", "Hayır. Araç ücretsizdir ve üyelik istemez.")]),
   dict(id="efatura", slug="e-fatura-xml-pdf-cevirme", tag="GİB", card="e-Fatura XML → PDF", fmt=(".xml", ".pdf"),
        libs=["jszip", "pdflib", "h2c"],
        title="e-Fatura XML PDF Çevirme – e-Arşiv XML'i PDF'e Dönüştür",
@@ -365,7 +371,7 @@ VER = hashlib.md5((_css + _js).encode()).hexdigest()[:8]
 
 
 # ================= v2 görüntüleme =================
-from content import TOOL_TEXT, HOME, HOME_PROBLEMS, HOME_FAQ
+from content import TOOL_TEXT, TOOL_DETAIL, HOME, HOME_PROBLEMS, HOME_FAQ
 for t in TOOLS:
     x = TOOL_TEXT.get(t["id"], {})
     for k in ("title", "desc", "who", "how", "gets"):
@@ -381,6 +387,18 @@ def ld(obj): return f'<script type="application/ld+json">{json.dumps(obj, ensure
 MD_LINK = re.compile(r"\[([^\]]+)\]\((/[^)\s]*)\)")
 def plain(s): return MD_LINK.sub(r"\1", s)
 def linked(s): return MD_LINK.sub(lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', e(s))
+def inline(s): return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", linked(s))
+def detail_html(secs):
+    out = []
+    for h, blocks in secs:
+        parts = []
+        for b in blocks:
+            if isinstance(b, str): parts.append(f"<p>{inline(b)}</p>")
+            elif b[0] == "ul": parts.append('<ul class="gets">' + "".join(f"<li>{inline(x)}</li>" for x in b[1]) + "</ul>")
+            elif b[0] == "table": parts.append('<div class="tbl"><table><thead><tr>' + "".join(f"<th>{e(x)}</th>" for x in b[1]) + "</tr></thead><tbody>"
+                                               + "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in row) + "</tr>" for row in b[2]) + "</tbody></table></div>")
+        out.append(f"<section><h2>{e(h)}</h2>{''.join(parts)}</section>")
+    return "\n  ".join(out)
 def faq_ld(faq): return {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in faq]}
 
 def head(title, desc, path, jsonld, body_attrs="", current=""):
@@ -522,6 +540,7 @@ for t in TOOLS:
 <div class="content">
   <section><h2>Ne işe yarar, kimin için?</h2><p>{e(t["about"][0])}</p><p><b>Kimin için:</b> {e(t.get("who", ""))}</p></section>
   <section><h2>Nasıl çalışır?</h2><p>{e(t.get("how", ""))}</p></section>
+  {detail_html(TOOL_DETAIL.get(t["id"], []))}
   <section><h2>Elinize ne geçer?</h2><ul class="gets">{gets}</ul></section>
   <section><h2>Sık sorulan sorular</h2><div class="qa">{faq}</div></section>
   <section class="next"><h2>3 adımda kullanın</h2><ol class="steps">{steps}</ol><p class="note" style="margin:0">Ücretsizdir; üyelik ya da kişisel bilgi istenmez.</p><a class="btn" href="{target}" onclick="var el=document.querySelector('{target}');if(el){{el.scrollIntoView({{behavior:'smooth',block:'center'}});setTimeout(function(){{el.focus()}},300)}};return false;">{next_btn}</a></section>
