@@ -3,7 +3,7 @@ title: Şikâyet Dilekçesi Örneği: Savcılığa Nasıl Yazılır?
 h1: Şikâyet dilekçesi nasıl yazılır? (Örnek metin)
 description: Savcılığa ya da kolluğa verilecek şikâyet dilekçesi örneği: dilekçede olması gerekenler, 6 aylık şikâyet süresi, nereye verileceği ve Word/PDF hazırlama.
 date: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-25
 tools: dilekce, word-udf, birlestir
 ---
 Şikâyet dilekçesi, şikâyet ettiğiniz makama hitaben yazılır; adınızı, T.C. kimlik numaranızı ve adresinizi, biliniyorsa şikâyet ettiğiniz kişiyi, olayı ve tarihini, delillerinizi ve en sonda ne istediğinizi içerir. Bir suç nedeniyle şikâyetçiyseniz dilekçeyi Cumhuriyet başsavcılığına ya da polis veya jandarmaya verirsiniz. Aşağıda doldurup kullanabileceğiniz bir örnek metin ve adım adım yazım düzeni var.
@@ -87,7 +87,7 @@ Aynı sayfa, şikâyete bağlı olmayan suçlarda (cinayet, yağma gibi) 6 aylı
 
 ## Kamu kurumu hakkında şikâyet nasıl yapılır?
 
-Bir kamu kurumunun işleminden şikâyetçiyseniz dilekçeyi doğrudan o kuruma verebilir ya da Cumhurbaşkanlığı İletişim Merkezi'ne (CİMER) başvurabilirsiniz. İletişim Başkanlığı'nın sık sorulan sorular sayfasına göre CİMER'e cimer.gov.tr ya da e-Devlet üzerinden, ALO 150 hattından veya mektup ve faksla başvurulabilir; 3071 sayılı Kanun kapsamındaki istek ve şikâyet başvurularına cevap verme süresi 30 gündür. Bir kamu kurumundan bilgi ya da belge istiyorsanız [bilgi edinme dilekçesi](/bilgi-edinme-dilekcesi/) daha uygun yoldur.
+Bir kamu kurumunun işleminden şikâyetçiyseniz dilekçeyi doğrudan o kuruma verebilir ya da Cumhurbaşkanlığı İletişim Merkezi'ne (CİMER) başvurabilirsiniz. İletişim Başkanlığı'nın sık sorulan sorular sayfasına göre CİMER'e cimer.gov.tr ya da e-Devlet üzerinden, ALO 150 hattından veya mektup ve faksla başvurulabilir; 3071 sayılı Kanun kapsamındaki istek ve şikâyet başvurularına cevap verme süresi 30 gündür. Bir kamu kurumundan bilgi ya da belge istiyorsanız [bilgi edinme dilekçesi](/bilgi-edinme-dilekcesi/) daha uygun yoldur. Bir şirketin ya da kurumun hakkınızda tuttuğu kişisel verileri öğrenmek veya sildirmek istiyorsanız [KVKK başvuru dilekçesi](/rehber/kvkk-basvuru-dilekcesi/) rehberine bakın.
 
 ## Sık sorulan sorular
 
