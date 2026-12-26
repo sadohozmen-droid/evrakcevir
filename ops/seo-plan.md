@@ -52,3 +52,8 @@ Rakip analizinden (21 Kasım 2026, `raporlar/rakip-2026-11-21.md`). Geliştirme 
 19. **EYP aracında eksik ek uyarısı**: v-imza.com "üst yazı var, ekler görünmüyor" sorununu ayrı işliyor. Paketin üstverisinde adı geçen ama paket içinde bulunmayan (fiziksel ya da harici) ekler listelenebilir. Önce örnek paketlerde üstverinin bunu içerip içermediği test edilmeli; fikir 15 ile birlikte yapılabilir.
 
 Öncelik notu: 5. fikir (tarayıcıda UDF düzenleyici) öne alınabilir; bu hafta dört tarayıcı editörü görüldü (udf.657.com.tr, udf.web.tr, uyapudf.com, e-udf.com; son ikisi yalnız arama sonucunda). 16. fikir (Chrome'da XSLT) hâlâ en acil araç düzeltmesi: Chrome 158 sorununu anlatan Türkçe sonuç görünmüyor, araç düzelirse bu boşluk doğrudan karşılanır.
+
+### 26 Aralık 2026 eklemeleri (`raporlar/rakip-2026-12-26.md`)
+20. **e-Fatura Excel aktarmada KDV oranı sütunları, tevkifat, toplam kontrolü ve çift kayıt atlama**: entegrefatura.com (yeni, Excel sorgusunda ilk sayfada) %1/%10/%20 KDV'yi ayrı sütunlara bölüyor, tevkifatı ayrı gösteriyor, matrah+KDV=ödenecek tutarlılığını kontrol edip uyuşmayanı işaretliyor, aynı ETTN'li faturayı bir kez yazıyor. Bizim aracımız (`extra.js` `invoiceRows`) tek "Toplam Vergi" sütunu veriyor (stopajı da topluyor, bkz. 17); ETTN zaten okunuyor. Mali müşavirin KDV beyannamesi hazırlığında doğrudan işe yarar; fikir 13 (İndirilecek KDV listesi) ve 17 ile birlikte yapılabilir. Küçük-orta JS değişikliği; `test_v2.py` ile, gerçek tevkifatlı faturayla denenmeli.
+
+Öncelik notu: 8. fikir (TIFF → PDF) için ikinci rakip görüldü: hukukos.com UDF dönüştürücüsü TIFF'i de kabul ediyor (OCR'lı). Biz OCR vaat etmeden yalnız TIFF → PDF yapabiliriz; Search Console'da "tif" sorgusu beklenmeden öne alınabilir.
