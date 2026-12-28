@@ -50,7 +50,7 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | indirilecek kdv listesi excel, e-fatura xml'den kdv listesi | /e-fatura-xml-excel-aktarma/ (SSS; liste biçimi yalnız gib.gov.tr / İVD duyurusundan doğrulanarak; araç fikri 13) | planlı |
 | e-defter berat dosyası görüntüleme, e-defter xml açma | yeni sayfa ancak araç fikri 14 yapılırsa; yapılmazsa açılmaz | planlı |
 | eyp görüntüleyici, eyp üst yazı ve ekleri indirme, şifreli eyp açılmıyor | /eyp-dosyasi-acma/ (başlık/SSS) | yayında |
-| sade istifa dilekçesi, kısa istifa dilekçesi | /istifa-dilekcesi/ (SSS; kısa metin örneği) | planlı |
+| sade istifa dilekçesi, kısa istifa dilekçesi | /istifa-dilekcesi/ (SSS; kısa metin örneği) | yayında |
 | uyap web udf görüntüleyici, uyap web editör, uyap editör web | /rehber/uyap-dokuman-editoru-nedir/ ve /rehber/udf-dosyasi-nasil-acilir/ (bölüm; resmî duyuru uyap.gov.tr/uyap-web-editor-yayinda ve udf.adalet.gov.tr arama sonucunda görüldü, içerikleri okunup giriş koşulu ve yerel dosya açma doğrulanmadan yazılmasın) | planlı |
 | e-fatura görüntülenmiyor, e-fatura xml'de yalnız kod görünüyor, chrome e-fatura açılmıyor (XSLT) | /rehber/e-fatura-xml-dosyasi-nasil-acilir/ (bölüm; Chrome 158 bilgisi developer.chrome.com'dan) | planlı |
 | eyp 1.3 2.0 2.1 farkı, eyp sürümleri, eyp açıldı ama ekler görünmüyor | /rehber/eyp-dosyasi-nedir/ (bölüm + SSS; sürüm tarihleri yalnız tccb.gov.tr/resmiyazisma/eyp/ sayfalarından doğrulanarak; rehberdeki Teknik Rehber yayımcısı bilgisi de aynı anda kontrol edilsin) | planlı |
@@ -61,3 +61,4 @@ Her arama niyetine tek sayfa. Durum: `yayında` / `planlı`.
 | e-fatura excel'i muhasebe programına aktarma (luca, zirve, logo, mikro) | /rehber/ yeni sayfa ya da /e-fatura-xml-excel-aktarma/ (SSS; içe aktarma biçimleri yalnız programların kendi resmî yardım sayfalarından doğrulanarak; doğrulanamazsa açılmaz) | planlı |
 | imz'den çıkan belge orijinal mi, imzalayan adı görünmüyor, imz dosyasında belge yok sadece imza var | /imz-dosyasi-acma/ (SSS; ayrık imza mesajı araçta var, extra.js; 'imzalayan görünmüyor' durumu önce araçta denenmeli) | planlı |
 | tif / tiff dosyası pdf'e çevirme, uyap tiff evrak açma | yeni araç sayfası ancak araç fikri 8 yapılırsa (OCR vaadi yok); yapılmazsa açılmaz | planlı |
+| kep adresi nasıl alınır, kep adresi nedir, kep hizmet sağlayıcıları, kep ücreti, kep zorunlu mu | /rehber/kep-adresi-nasil-alinir/ (yalnız btk.gov.tr KEP SSS, genel bilgi, mevzuat ve sağlayıcı listesi sayfalarından; başvuru belgeleri sağlayıcıya bırakıldı, ücret tutarı yazılmadı) | yayında |

@@ -3,7 +3,7 @@ title: EYP Dosyası Nedir? KEP ile Gelen Paket Nasıl Açılır
 h1: EYP dosyası nedir, nasıl açılır?
 description: EYP, kamu kurumlarının resmî yazıyı ve eklerini tek dosyada gönderdiği e-Yazışma Paketidir. KEP ile gelen .eyp dosyasını programsız açmanın yolu burada.
 date: 2026-11-16
-updated: 2026-12-14
+updated: 2026-12-28
 tools: eyp, imz, udf-pdf
 ---
 EYP dosyası, bir kamu kurumunun resmî yazıyı, eklerini ve belgenin bilgilerini tek pakette gönderdiği **e-Yazışma Paketi**dir. Bilgisayarınız bu uzantıyı tanımadığı için çift tıklayınca açılmaz. Paketi programsız açmanın en kolay yolu, dosyayı [EYP açma aracına](/eyp-dosyasi-acma/) bırakıp üst yazıyı ve ekleri ayrı ayrı indirmektir.
@@ -12,7 +12,7 @@ EYP dosyası, bir kamu kurumunun resmî yazıyı, eklerini ve belgenin bilgileri
 
 EYP, kamu kurumları arasında ve kurumlardan şirketlere ya da vatandaşlara gönderilen elektronik resmî yazıların standart paket biçimidir. Paketin yapısı, Cumhurbaşkanlığı Dijital Dönüşüm Ofisi Başkanlığının yayımladığı **e-Yazışma Teknik Rehberi**nde tanımlanır. Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik (10.06.2020 tarihli, 31151 sayılı Resmî Gazete) bu rehbere atıf yapar; rehber belgelerin yapısını, biçimini, imzalama ve şifreleme gibi teknik konularını düzenler.
 
-Kurumların elektronik belge yönetim sistemleri (EBYS) yazıyı imzaladıktan sonra paketi kendiliğinden oluşturur. Size genellikle KEP (Kayıtlı Elektronik Posta) adresinize ek olarak ulaşır.
+Kurumların elektronik belge yönetim sistemleri (EBYS) yazıyı imzaladıktan sonra paketi kendiliğinden oluşturur. Size genellikle KEP (Kayıtlı Elektronik Posta) adresinize ek olarak ulaşır. Henüz KEP adresiniz yoksa nasıl alınacağını [KEP adresi nasıl alınır?](/rehber/kep-adresi-nasil-alinir/) rehberinde anlattık.
 
 ## EYP paketinin içinde ne var?
 
