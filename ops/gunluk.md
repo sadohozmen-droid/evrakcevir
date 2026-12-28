@@ -80,3 +80,4 @@
 - 2026-12-26: Günlük rapor (Search Console 19-25 Aralık: 10 tık / 81 gösterim, önceki 7 güne göre tık -%9, gösterim -%13; 25 Aralık 0 / 6, sıra 23,3). www sertifika hatası sürüyor (#2). Site değişikliği yok.
 - 2026-12-26: Rakip analizi (ops/raporlar/rakip-2026-12-26.md): 8 ana sorgunun hiçbirinde görünmüyoruz (EYP'de yine düştük); yeni rakipler evrakmasasi.com (İMZ 4., aynı konum), hukukos.com (UDF+TIFF), entegrefatura.com (e-Fatura Excel: KDV kırılımı, tevkifat, toplam kontrolü). Tabloya 4 planlı niyet, seo-plan.md'ye araç fikri 20 ve 8. fikir için öncelik notu. Site değişikliği yok.
 - 2026-12-27: Günlük rapor (Search Console rakamı alınamadı: Supermetrics deneme süresi bitti, günlük hak kullanılmış). www sertifika hatası sürüyor (#2). Site değişikliği yok.
+- 2026-12-28: Günlük rapor + haftalık özet (Search Console rakamı alınamadı: Supermetrics deneme süresi bitti). www sertifika hatası sürüyor (#2). Site değişikliği yok.
